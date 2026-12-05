@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>限免雷达 · App Store 限时免费监控</title>
+<style>
+  :root{
+    --green:#00A63F; --green-dark:#00872F; --bg:#EDF2EC; --card:#FFFFFF;
+    --text:#1A1A1A; --sub:#8A8F8A; --line:#EDEDED; --chip:#F4F6F4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text);
+    max-width:560px; margin:0 auto; padding:18px 14px 40px;
+  }
+  a{color:inherit;text-decoration:none}
+  /* 顶栏 */
+  .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .brand{display:flex;align-items:center;gap:7px;font-size:14px;color:#3D443D}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none;
+       box-shadow:0 0 0 4px rgba(0,166,63,.15)}
+  .top-actions{display:flex;align-items:center;gap:8px}
+  .btn-refresh{
+    background:var(--green); color:#fff; border:none; cursor:pointer;
+    font-size:14px; font-weight:600; padding:9px 18px; border-radius:999px;
+  }
+  .btn-refresh:active{background:var(--green-dark)}
+  .btn-refresh:disabled{opacity:.55}
+  .btn-gear{
+    width:38px;height:38px;border-radius:50%;border:none;background:var(--card);
+    font-size:18px;cursor:pointer;color:#555;box-shadow:0 1px 4px rgba(0,0,0,.06);
+  }
+  h1{font-size:29px;font-weight:800;letter-spacing:.5px;margin:4px 0 16px}
+  h1 .n{color:var(--green)}
+  /* 统计卡 */
+  .stats{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:10px;margin-bottom:12px}
+  .stat{background:var(--card);border-radius:14px;padding:16px 8px;text-align:center;
+        box-shadow:0 1px 4px rgba(0,0,0,.04)}
+  .stat .v{font-size:24px;font-weight:800}
+  .stat .v.money{color:var(--green);font-size:19px;line-height:1.35}
+  .stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+  .updated{font-size:12.5px;color:var(--sub);line-height:1.6;margin:2px 2px 14px}
+  /* 筛选 */
+  .caps{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .caps::-webkit-scrollbar{display:none}
+  .cap{
+    flex:none;border:1.5px solid #D9DED9;background:var(--card);color:var(--text);
+    font-size:14px;padding:8px 16px;border-radius:999px;cursor:pointer;
+  }
+  .cap.on{background:#20241F;border-color:#20241F;color:#fff;font-weight:600}
+  .region-row{display:flex;align-items:center;gap:8px;margin:10px 0 14px;flex-wrap:wrap}
+  .region-row .lbl{font-size:14px;color:#555;margin-right:2px}
+  .cap.green.on{background:var(--green);border-color:var(--green)}
+  .tools{display:flex;gap:10px;margin-bottom:16px}
+  .search{
+    flex:1;display:flex;align-items:center;background:var(--card);border-radius:999px;
+    padding:0 16px;height:44px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+  .search input{border:none;outline:none;font-size:14.5px;width:100%;background:transparent}
+  .cat{
+    height:44px;border:none;background:var(--card);border-radius:12px;font-size:14.5px;
+    padding:0 12px;box-shadow:0 1px 4px rgba(0,0,0,.04);max-width:42%;
+  }
+  /* 应用卡片 */
+  .card{
+    background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px;
+    box-shadow:0 1px 5px rgba(0,0,0,.05);position:relative;
+  }
+  .card-head{display:flex;gap:12px}
+  .icon{width:58px;height:58px;border-radius:13px;flex:none;background:#F0F0F0;object-fit:cover}
+  .card-main{flex:1;min-width:0}
+  .title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+  .app-title{font-size:16.5px;font-weight:700;line-height:1.3;word-break:break-all}
+  .star{
+    border:none;background:none;font-size:21px;line-height:1;cursor:pointer;color:#C9CCC9;flex:none;padding:0 2px;
+  }
+  .star.on{color:#F5A623}
+  .meta{font-size:13px;color:#6E726E;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .badges{display:flex;align-items:center;gap:8px;margin-top:9px;flex-wrap:wrap}
+  .badge{background:#E3F4E9;color:var(--green-dark);font-size:12px;font-weight:600;
+         padding:3px 9px;border-radius:6px}
+  .verified{font-size:12px;color:#9AA09A;display:flex;align-items:center;gap:4px}
+  .verified i{width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block}
+  .rating{font-size:12.5px;color:#555}
+  .card-foot{display:flex;align-items:flex-end;justify-content:space-between;margin-top:12px;gap:10px}
+  .price-line{font-size:15px}
+  .old-price{color:#9AA09A;text-decoration:line-through;margin-right:7px}
+  .free{color:var(--green);font-weight:800;font-size:16px}
+  .source{font-size:12px;color:#9AA09A;margin-top:5px}
+  .btn-get{
+    background:var(--green);color:#fff;font-size:15px;font-weight:700;border:none;cursor:pointer;
+    padding:11px 22px;border-radius:999px;flex:none;
+  }
+  .btn-get:active{background:var(--green-dark)}
+  .empty,.loading{
+    text-align:center;color:var(--sub);font-size:14.5px;padding:52px 20px;line-height:1.8;
+  }
+  .err{
+    background:#FFF4E5;color:#8A5A00;border-radius:10px;font-size:13px;
+    padding:10px 14px;margin-bottom:12px;line-height:1.6;display:none;
+  }
+  footer{text-align:center;color:#B7BBB7;font-size:12px;margin-top:22px;line-height:1.7}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand"><span class="dot"></span><span>限免雷达 · 每 <span id="intervalText">6</span> 小时自动刷新</span></div>
+  <div class="top-actions">
+    <button class="btn-gear" title="设置" onclick="location.href='settings.html'">⚙︎</button>
+    <button class="btn-refresh" id="btnRefresh">立即刷新</button>
+  </div>
+</div>
+
+<h1>今天有 <span class="n" id="totalCount">–</span> 个应用在限免</h1>
+
+<div class="stats">
+  <div class="stat"><div class="v" id="statApp">–</div><div class="l">本体限免</div></div>
+  <div class="stat"><div class="v" id="statIap">–</div><div class="l">内购限免</div></div>
+  <div class="stat"><div class="v money" id="statSaved">–</div><div class="l">本体原价合计可省</div></div>
+</div>
+
+<p class="updated" id="updatedNote">正在加载数据…</p>
+<div class="err" id="errBox"></div>
+
+<div class="caps" id="typeCaps">
+  <button class="cap on" data-type="all">全部限免</button>
+  <button class="cap" data-type="app">本体限免 <span id="cntApp"></span></button>
+  <button class="cap" data-type="iap">内购限免 <span id="cntIap"></span></button>
+  <button class="cap" data-type="fav">我的收藏</button>
+</div>
+
+<div class="region-row">
+  <span class="lbl">地区</span>
+  <span id="regionCaps" style="display:flex;gap:8px">
+    <button class="cap green on" data-region="all">全部地区 <span id="cntAll"></span></button>
+    <button class="cap green" data-region="cn">国区 <span id="cntCn"></span></button>
+    <button class="cap green" data-region="us">美区 <span id="cntUs"></span></button>
+  </span>
+</div>
+
+<div class="tools">
+  <label class="search"><input id="searchInput" type="search" placeholder="搜应用名、开发者…"></label>
+  <select class="cat" id="catSelect"><option value="">全部分类</option></select>
+</div>
+
+<div id="list"><div class="loading">加载中…</div></div>
+
+<footer>数据来源：AppRaven 降价动态 × 苹果官方接口逐区验价<br>价格随时可能恢复，看到喜欢的请尽快领取</footer>
+
+<script>
+(function(){
+  "use strict";
+  var SETTINGS_KEY = "radar_settings";
+  var FAV_KEY = "radar_favorites";
+
+  function loadSettings(){
+    try{ return JSON.parse(localStorage.getItem(SETTINGS_KEY)) || {}; }
+    catch(e){ return {}; }
+  }
+  var settings = loadSettings();
+  var refreshHours = Number(settings.refreshHours) || 6;
+  document.getElementById("intervalText").textContent = refreshHours;
+
+  var state = {
+    data: null,
+    type: "all",
+    region: settings.region || "all",
+    query: "",
+    category: "",
+    favorites: loadFavorites()
+  };
+
+  function loadFavorites(){
+    try{ return JSON.parse(localStorage.getItem(FAV_KEY)) || []; }
+    catch(e){ return []; }
+  }
+  function saveFavorites(){
+    localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites));
+  }
+  function favKey(item){ return item.itunes_id + ":" + item.free_type; }
+  function isFav(item){ return state.favorites.indexOf(favKey(item)) >= 0; }
+
+  function relTime(iso){
+    if(!iso) return "";
+    var t = new Date(iso).getTime();
+    if(isNaN(t)) return "";
+    var diff = Date.now() - t;
+    if(diff < 0) diff = 0;
+    var mins = Math.floor(diff / 60000);
+    if(mins < 1) return "刚刚";
+    if(mins < 60) return mins + " 分钟前";
+    var hours = Math.floor(mins / 60);
+    if(hours < 24) return hours + " 小时前";
+    return Math.floor(hours / 24) + " 天前";
+  }
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function fmtMoney(v){
+    if(v == null) return "0";
+    return (Math.round(v * 100) / 100).toString().replace(/\.0+$/, "").replace(/(\.\d)0$/, "$1");
+  }
+  function oldPriceText(item){
+    if(item.old_price_cny) return "¥" + fmtMoney(item.old_price_cny);
+    if(item.old_price_usd) return "$" + fmtMoney(item.old_price_usd);
+    return "";
+  }
+  function regionText(item){
+    var names = {cn:"国区", us:"美区"};
+    return item.regions.map(function(r){ return names[r] || r; }).join(" · ");
+  }
+
+  function filteredItems(){
+    var items = (state.data && state.data.items) || [];
+    return items.filter(function(it){
+      if(state.type === "app" && it.free_type !== "app") return false;
+      if(state.type === "iap" && it.free_type !== "iap") return false;
+      if(state.type === "fav" && !isFav(it)) return false;
+      if(state.region !== "all" && it.regions.indexOf(state.region) < 0) return false;
+      if(state.category && it.category !== state.category) return false;
+      if(state.query){
+        var q = state.query.toLowerCase();
+        var hay = (it.title + " " + it.developer).toLowerCase();
+        if(hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function render(){
+    var data = state.data;
+    var list = document.getElementById("list");
+    if(!data){
+      list.innerHTML = '<div class="loading">加载中…</div>';
+      return;
+    }
+    var items = data.items || [];
+    var stats = data.stats || {};
+    document.getElementById("totalCount").textContent = items.length;
+    document.getElementById("statApp").textContent = stats.app_free != null ? stats.app_free : 0;
+    document.getElementById("statIap").textContent = stats.iap_free != null ? stats.iap_free : 0;
+    document.getElementById("statSaved").innerHTML =
+      "$" + fmtMoney(stats.saved_usd || 0) + " +<br>¥" + fmtMoney(stats.saved_cny || 0);
+    document.getElementById("cntApp").textContent = stats.app_free != null ? stats.app_free : "";
+    document.getElementById("cntIap").textContent = stats.iap_free != null ? stats.iap_free : "";
+    document.getElementById("cntAll").textContent = items.length;
+    document.getElementById("cntCn").textContent = items.filter(function(i){return i.regions.indexOf("cn")>=0;}).length;
+    document.getElementById("cntUs").textContent = items.filter(function(i){return i.regions.indexOf("us")>=0;}).length;
+
+    var ch = data.changes || {};
+    document.getElementById("updatedNote").textContent =
+      "数据更新于 " + relTime(data.updated_at) + " · 本次刷新：新确认本体限免 " +
+      (ch.new_app_free || 0) + " 个、内购限免 " + (ch.new_iap_free || 0) + " 个，" +
+      (ch.ended || 0) + " 个已恢复原价并移入“已结束”。";
+
+    // 分类下拉（保持当前选择）
+    var sel = document.getElementById("catSelect");
+    var cats = [];
+    items.forEach(function(i){ if(i.category && cats.indexOf(i.category) < 0) cats.push(i.category); });
+    cats.sort();
+    var cur = sel.value;
+    sel.innerHTML = '<option value="">全部分类</option>' + cats.map(function(c){
+      return '<option value="' + esc(c) + '"' + (c === cur ? " selected" : "") + '>' + esc(c) + "</option>";
+    }).join("");
+
+    var shown = filteredItems();
+    if(!shown.length){
+      list.innerHTML = '<div class="empty">没有符合条件的应用<br>换个筛选或点「立即刷新」试试</div>';
+      return;
+    }
+    list.innerHTML = shown.map(function(it){
+      var old = oldPriceText(it);
+      var ratingHtml = it.rating ? '★ ' + (Math.round(it.rating * 10) / 10) + "（" + (it.rating_count || 0) + "）" : "暂无评分";
+      var badge = it.free_type === "iap" ? "内购限免" : "本体限免";
+      var name = it.title + (it.free_type === "iap" && it.iap_title ? " · " + it.iap_title : "");
+      return '' +
+      '<div class="card">' +
+        '<div class="card-head">' +
+          '<img class="icon" loading="lazy" src="' + esc(it.icon) + '" alt="">' +
+          '<div class="card-main">' +
+            '<div class="title-row"><div class="app-title">' + esc(name) + '</div>' +
+            '<button class="star' + (isFav(it) ? " on" : "") + '" data-fav="' + esc(favKey(it)) + '" title="收藏">★</button></div>' +
+            '<div class="meta">' + esc(it.developer) + " · " + esc(it.category) + " · " + esc(regionText(it)) + "</div>" +
+            '<div class="badges"><span class="badge">' + badge + '</span>' +
+            '<span class="verified"><i></i>' + relTime(data.updated_at) + '验过价</span>' +
+            '<span class="rating">' + ratingHtml + "</span></div>" +
+          "</div>" +
+        "</div>" +
+        '<div class="card-foot">' +
+          '<div><div class="price-line">' + (old ? '<span class="old-price">' + esc(old) + "</span>" : "") +
+          '<span class="free">免费</span></div>' +
+          '<div class="source">来源：AppRaven · ' + relTime(it.discovered_at) + "发现</div></div>" +
+          '<button class="btn-get" data-url="' + esc(it.store_url) + '">去领取</button>' +
+        "</div>" +
+      "</div>";
+    }).join("");
+
+    list.querySelectorAll("[data-fav]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var key = btn.getAttribute("data-fav");
+        var idx = state.favorites.indexOf(key);
+        if(idx >= 0) state.favorites.splice(idx, 1); else state.favorites.push(key);
+        saveFavorites();
+        render();
+      });
+    });
+    list.querySelectorAll("[data-url]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        window.open(btn.getAttribute("data-url"), "_blank");
+      });
+    });
+  }
+
+  function setActiveCaps(containerId, attr, value){
+    document.querySelectorAll("#" + containerId + " .cap").forEach(function(c){
+      c.classList.toggle("on", c.getAttribute(attr) === value);
+    });
+  }
+
+  function loadData(){
+    var btn = document.getElementById("btnRefresh");
+    btn.disabled = true;
+    btn.textContent = "刷新中…";
+    fetch("data/apps.json?t=" + Date.now(), {cache: "no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(json){
+        state.data = json;
+        document.getElementById("errBox").style.display = "none";
+        render();
+      })
+      .catch(function(e){
+        var box = document.getElementById("errBox");
+        box.style.display = "block";
+        box.textContent = state.data
+          ? "刷新失败，已显示上次数据：" + e.message
+          : "数据加载失败：" + e.message + "（请确认 data/apps.json 已生成）";
+        if(!state.data){
+          document.getElementById("list").innerHTML = '<div class="empty">暂时没有数据</div>';
+        }
+      })
+      .finally(function(){
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      });
+  }
+
+  document.getElementById("btnRefresh").addEventListener("click", loadData);
+  document.querySelectorAll("#typeCaps .cap").forEach(function(c){
+    c.addEventListener("click", function(){
+      state.type = c.getAttribute("data-type");
+      setActiveCaps("typeCaps", "data-type", state.type);
+      render();
+    });
+  });
+  document.querySelectorAll("#regionCaps .cap").forEach(function(c){
+    c.addEventListener("click", function(){
+      state.region = c.getAttribute("data-region");
+      setActiveCaps("regionCaps", "data-region", state.region);
+      render();
+    });
+  });
+  setActiveCaps("regionCaps", "data-region", state.region);
+  document.getElementById("searchInput").addEventListener("input", function(e){
+    state.query = e.target.value.trim();
+    render();
+  });
+  document.getElementById("catSelect").addEventListener("change", function(e){
+    state.category = e.target.value;
+    render();
+  });
+
+  loadData();
+  // 按设置自动刷新
+  setInterval(loadData, refreshHours * 3600 * 1000);
+  // 相对时间每分钟更新一次显示
+  setInterval(function(){ if(state.data) render(); }, 60000);
+})();
+</script>
+</body>
+</html>
