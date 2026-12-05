@@ -1,1695 +1,1576 @@
 {
-  "updated_at": "2026-12-05T03:37:36Z",
-  "stats": {
-    "app_free": 70,
-    "iap_free": 0,
-    "saved_usd": 2818.3,
-    "saved_cny": 19967.03
+ "updated_at": "2026-12-04T20:00:00Z",
+ "stats": {
+  "app_free": 70,
+  "iap_free": 0,
+  "saved_usd": 2818.3,
+  "saved_cny": 19967.03
+ },
+ "changes": {
+  "new_app_free": 0,
+  "new_iap_free": 0,
+  "ended": 0
+ },
+ "items": [
+  {
+   "itunes_id": 1492917972,
+   "title": "Acana My Whiskey",
+   "developer": "@pps4Me",
+   "category": "Reference",
+   "genres": [
+    "Reference",
+    "Lifestyle"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/92/2c/6d922c38-8e48-c07f-8fea-8ef21adf6029/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 161.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/acana-my-whiskey/id1492917972?uo=4",
+   "discovered_at": "2026-12-05T02:15:36.045253717Z"
   },
-  "changes": {
-    "new_app_free": 0,
-    "new_iap_free": 0,
-    "ended": 0
+  {
+   "itunes_id": 1106824540,
+   "title": "Lamp TV",
+   "developer": "Sandro Rossetti",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/23/7f/18237f7f-7513-591f-ea78-17d57ee7e726/App_Icon_-_Small-marketing.lsr/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/lamp-tv/id1106824540?uo=4",
+   "discovered_at": "2026-12-05T02:12:15.609465885Z"
   },
-  "items": [
-    {
-      "itunes_id": 6760588830,
-      "title": "MilkTeaLover: Bubble Tea Hub",
-      "developer": "WD Studio",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Food & Drink"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/67/13/f467132f-a8fa-17dc-5a5b-06af51cfdb80/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%A5%B6%E8%8C%B6%E6%97%A5%E8%AE%B0-ai-%E8%B4%B4%E7%BA%B8-%E7%B3%96%E5%88%86%E8%BF%BD%E8%B8%AA/id6760588830?uo=4",
-      "discovered_at": "2026-12-05T02:57:17.464705572Z"
-    },
-    {
-      "itunes_id": 6749249367,
-      "title": "Hale Ono Loa",
-      "developer": "H Valeur",
-      "category": "Travel",
-      "genres": [
-        "Travel",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/52/e2/4752e242-9d50-9019-eed0-dfc3fca22e82/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/hale-ono-loa/id6749249367?uo=4",
-      "discovered_at": "2026-12-05T02:53:52.941431137Z"
-    },
-    {
-      "itunes_id": 6788013824,
-      "title": "CyberPalm",
-      "developer": "璐敏 黄",
-      "category": "Utilities",
-      "genres": [
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ab/c8/5babc8fa-89b9-a594-e756-d032cf4e8b94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E8%B5%9B%E5%8D%9A%E6%89%8B/id6788013824?uo=4",
-      "discovered_at": "2026-12-05T02:42:25.217924Z"
-    },
-    {
-      "itunes_id": 6741576760,
-      "title": "ABV Calculator: Brew & Distill",
-      "developer": "晨阳 段",
-      "category": "Food & Drink",
-      "genres": [
-        "Food & Drink"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/7f/cd/e27fcd67-83a3-630a-5e5b-76745ef736b3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E9%85%92%E7%B2%BE%E5%BA%A6%E8%AE%A1%E7%AE%97%E5%99%A8-%E7%99%BD%E9%85%92%E9%99%8D%E5%BA%A6-%E7%B3%96%E5%BA%A6%E6%8D%A2%E7%AE%97/id6741576760?uo=4",
-      "discovered_at": "2026-12-05T02:32:50.415736Z"
-    },
-    {
-      "itunes_id": 6782980415,
-      "title": "KanjiWend: Learn Japanese",
-      "developer": "Gal Itach",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Word",
-        "Puzzle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/0d/dd/a50ddd9b-2e2f-bc77-859f-7aacd08e29aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/kanjiwend-learn-japanese/id6782980415?uo=4",
-      "discovered_at": "2026-12-05T02:30:25.298393184Z"
-    },
-    {
-      "itunes_id": 1492917972,
-      "title": "Acana My Whiskey",
-      "developer": "@pps4Me",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Lifestyle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/92/2c/6d922c38-8e48-c07f-8fea-8ef21adf6029/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 161.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/acana-my-whiskey/id1492917972?uo=4",
-      "discovered_at": "2026-12-05T02:15:36.045253717Z"
-    },
-    {
-      "itunes_id": 1106824540,
-      "title": "Lamp TV",
-      "developer": "Sandro Rossetti",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/23/7f/18237f7f-7513-591f-ea78-17d57ee7e726/App_Icon_-_Small-marketing.lsr/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/lamp-tv/id1106824540?uo=4",
-      "discovered_at": "2026-12-05T02:12:15.609465885Z"
-    },
-    {
-      "itunes_id": 6770349146,
-      "title": "Middle Ages Throne Game",
-      "developer": "Nicholas Bouch",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Simulation",
-        "Games",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/db/06/f2db06d1-bb8f-4482-143e-344741e58c39/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/middle-ages-throne-game/id6770349146?uo=4",
-      "discovered_at": "2026-12-05T02:10:23.743969228Z"
-    },
-    {
-      "itunes_id": 1612882454,
-      "title": "Music Practice Journal",
-      "developer": "Nicholas Wylie",
-      "category": "Productivity",
-      "genres": [
-        "Productivity",
-        "Music"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/dd/23/4ddd23fb-05f7-94b4-15e5-c465fb08e16d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.7,
-      "rating_count": 7,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/music-practice-journal/id1612882454?uo=4",
-      "discovered_at": "2026-12-05T02:08:10.951914762Z"
-    },
-    {
-      "itunes_id": 6835934758,
-      "title": "SonoHush: Focus & White Noise",
-      "developer": "Hangzhou Wenxu Interactive Technology Co., Ltd",
-      "category": "Productivity",
-      "genres": [
-        "Productivity",
-        "Music"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/98/da/c198dade-3133-c0fb-f27d-b355de639396/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/sonohush-focus-white-noise/id6835934758?uo=4",
-      "discovered_at": "2026-12-05T01:42:01.021994864Z"
-    },
-    {
-      "itunes_id": 481170005,
-      "title": "MathStudio Express",
-      "developer": "Pomegranate Apps LLC",
-      "category": "Education",
-      "genres": [
-        "Education",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/b6/05/20b60578-d0b4-5f05-e286-333372b527f8/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/mathstudio-express/id481170005?mt=12&uo=4",
-      "discovered_at": "2026-12-05T00:30:23.439940272Z"
-    },
-    {
-      "itunes_id": 6799608995,
-      "title": "Quadrivium: Logic Squares",
-      "developer": "Tobias Reithmeier",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education",
-        "Puzzle",
-        "Board"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/53/b9/aa53b984-b3da-5a44-f6bd-ac9528e9ef5d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/quadrivium-logic-squares/id6799608995?uo=4",
-      "discovered_at": "2026-12-05T00:00:29.446116071Z"
-    },
-    {
-      "itunes_id": 6761734350,
-      "title": "Tsugi: Zen Dominosa Puzzle",
-      "developer": "Tobias Reithmeier",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Puzzle",
-        "Entertainment",
-        "Board"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/74/64/d074641a-bf28-fcd9-8487-45e04338d924/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/tsugi-zen-dominosa-puzzle/id6761734350?uo=4",
-      "discovered_at": "2026-12-04T22:45:37.854059910Z"
-    },
-    {
-      "itunes_id": 6817357562,
-      "title": "Uair: Timesheet & Time Tracker",
-      "developer": "Craig Hamilton",
-      "category": "Productivity",
-      "genres": [
-        "Productivity",
-        "Business"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7b/8b/537b8bad-f502-ac2e-9840-28d6ac28e318/Uair-0-0-85-220-0-6-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 126.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/uair-timesheet-time-tracker/id6817357562?mt=12&uo=4",
-      "discovered_at": "2026-12-04T21:58:32.516402280Z"
-    },
-    {
-      "itunes_id": 6787053879,
-      "title": "FloatWatch - Stock Ticker",
-      "developer": "玮 王",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/b8/44/46b844c1-78d3-06c2-2ff0-6da4706a45e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/floatwatch-%E7%81%B5%E5%8A%A8%E5%B2%9B-%E6%82%AC%E6%B5%AE%E7%AA%97%E7%9B%AF%E7%9B%98/id6787053879?uo=4",
-      "discovered_at": "2026-12-04T21:44:31.490415610Z"
-    },
-    {
-      "itunes_id": 6803537509,
-      "title": "FitCheck - AI Stylist",
-      "developer": "Ona Pacholo Asis",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/69/86/7b69866a-4123-c9fd-c3d5-5f64855377f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 25.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/fitcheck-ai-stylist/id6803537509?uo=4",
-      "discovered_at": "2026-12-04T21:30:10.796790053Z"
-    },
-    {
-      "itunes_id": 1073031404,
-      "title": "Super Video Enhancer",
-      "developer": "AnyMP4 Studio",
-      "category": "Photo & Video",
-      "genres": [
-        "Photo & Video",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/ad/5e/47ad5e52-54dd-dd6f-0d6e-54326c747985/app_mac_store.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 201.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E8%A7%86%E9%A2%91%E5%A2%9E%E5%BC%BA%E5%99%A8/id1073031404?mt=12&uo=4",
-      "discovered_at": "2026-12-04T20:33:46.295535Z"
-    },
-    {
-      "itunes_id": 6744131057,
-      "title": "GPS Area Measure",
-      "developer": "Le Giang Nam",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Business"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/95/93/679593ae-842d-ccaf-48fc-cd640b9e92e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 4.8,
-      "rating_count": 25,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/gps-area-measure/id6744131057?uo=4",
-      "discovered_at": "2026-12-04T19:55:22.287757102Z"
-    },
-    {
-      "itunes_id": 1587556593,
-      "title": "Mínimo común múltiplo",
-      "developer": "H Valeur",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/00/9e/3d/009e3dd3-7f5a-d961-efe0-1353e15721c9/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/m%C3%ADnimo-com%C3%BAn-m%C3%BAltiplo/id1587556593?uo=4",
-      "discovered_at": "2026-12-04T19:15:54.129035332Z"
-    },
-    {
-      "itunes_id": 1422614599,
-      "title": "Word Search Games PRO",
-      "developer": "Michal Sajban",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Word",
-        "Puzzle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/28/fb/9d28fbd8-491c-a00b-e7dc-cd0052549c0d/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/word-search-games-pro/id1422614599?uo=4",
-      "discovered_at": "2026-12-04T19:10:51.231049Z"
-    },
-    {
-      "itunes_id": 1456825257,
-      "title": "US Fetal",
-      "developer": "Jose Rogelio Cruz Martinez",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Medical"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5f/60/2f/5f602f91-6e7c-a399-d37d-4f80764ce686/AppIcon-0-1x_U007emarketing-0-0-85-220-0-10.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 131.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/us-fetal/id1456825257?uo=4",
-      "discovered_at": "2026-12-04T17:33:48.705848Z"
-    },
-    {
-      "itunes_id": 6824129087,
-      "title": "NextMAX",
-      "developer": "H Valeur",
-      "category": "Navigation",
-      "genres": [
-        "Navigation",
-        "Travel"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ed/e7/cfede703-8fbd-87fb-e35a-774dd89ec6e0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/nextmax/id6824129087?uo=4",
-      "discovered_at": "2026-12-04T17:23:16.713151252Z"
-    },
-    {
-      "itunes_id": 1631759286,
-      "title": "kgV",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/53/15/2b/53152b26-1121-73a6-ba06-134d759c0996/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/kgv/id1631759286?uo=4",
-      "discovered_at": "2026-12-04T17:21:26.336636Z"
-    },
-    {
-      "itunes_id": 1572012661,
-      "title": "Least Common Multiple (LCM)",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/6b/0e/1b6b0e90-92c7-d7d5-21b6-e7cf38fc5c81/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/least-common-multiple-lcm/id1572012661?uo=4",
-      "discovered_at": "2026-12-04T17:17:57.317039712Z"
-    },
-    {
-      "itunes_id": 6832136677,
-      "title": "Remind & Record",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/c4/d3/71c4d373-6fab-f74b-4d6d-44889543fbed/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/remind-record/id6832136677?uo=4",
-      "discovered_at": "2026-12-04T17:16:31.781346050Z"
-    },
-    {
-      "itunes_id": 1587501767,
-      "title": "Escape from Crimson Manor Ep.1",
-      "developer": "MediaCity Games",
-      "category": "Adventure",
-      "genres": [
-        "Adventure",
-        "Games",
-        "Puzzle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/25/4d/f5254dcd-a00d-be1b-339e-02ee652126c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 3.7,
-      "rating_count": 62,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/escape-from-crimson-manor-ep-1/id1587501767?uo=4",
-      "discovered_at": "2026-12-04T16:58:02.935961700Z"
-    },
-    {
-      "itunes_id": 6780187316,
-      "title": "FlyWorld - 3D City Flight Tour",
-      "developer": "Goateraction",
-      "category": "Travel",
-      "genres": [
-        "Travel",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f9/2d/74f92db8-3c1c-c712-8589-33e3bb82d07b/FlyWorld-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/flyworld-3d%E5%9F%8E%E5%B8%82%E9%A3%9E%E8%A1%8C%E6%B8%B8%E8%A7%88/id6780187316?uo=4",
-      "discovered_at": "2026-12-04T16:40:58.106777135Z"
-    },
-    {
-      "itunes_id": 1374808445,
-      "title": "AnyMP4 HEIC to JPG Converter",
-      "developer": "AnyMP4 Studio",
-      "category": "Developer Tools",
-      "genres": [
-        "Developer Tools",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/06/eb/db/06ebdb85-7876-bf70-9e4c-7f3dce6d92c0/app_mac_store.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/anymp4-heic%E5%88%B0jpg%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%E5%99%A8/id1374808445?mt=12&uo=4",
-      "discovered_at": "2026-12-04T16:20:41.747480Z"
-    },
-    {
-      "itunes_id": 890932971,
-      "title": "8bitWar: Origins",
-      "developer": "Rosendahl Software AB",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Action",
-        "Games"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/49/49/c4/4949c478-d4a0-97ca-9af9-ca684ab0dd42/mzl.kfvgmlni.png/100x100bb.jpg",
-      "rating": 4.7,
-      "rating_count": 195,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/8bitwar-origins/id890932971?uo=4",
-      "discovered_at": "2026-12-04T15:42:04.596579258Z"
-    },
-    {
-      "itunes_id": 1222681359,
-      "title": "RC Car SetUp Wizard",
-      "developer": "Michal Boor",
-      "category": "Sports",
-      "genres": [
-        "Sports",
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/08/bc/8608bcd6-74dc-2179-4ef3-7486093f6a09/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 3.7,
-      "rating_count": 3,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/rc-car-setup-wizard/id1222681359?uo=4",
-      "discovered_at": "2026-12-04T15:31:45.260688Z"
-    },
-    {
-      "itunes_id": 1327939044,
-      "title": "Axolotta",
-      "developer": "Renate Wuenschl",
-      "category": "Stickers",
-      "genres": [
-        "Stickers"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/0c/25/2b0c25b8-2225-368b-9506-c0768fa576e5/iMessage_App_Icon-0-0-1x_U007emarketing-0-85-181.png/100x100bb.jpg",
-      "rating": 1.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/axolotta/id1327939044?uo=4",
-      "discovered_at": "2026-12-04T15:07:01.534183Z"
-    },
-    {
-      "itunes_id": 6811765141,
-      "title": "Hedgehog Brew – Coffee Journal",
-      "developer": "灿耿 陈",
-      "category": "Food & Drink",
-      "genres": [
-        "Food & Drink"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/c3/ce/e3c3cea5-dcdf-4189-82bb-96e1652b07a6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%88%BA%E7%8C%AC%E5%92%96%E5%95%A1/id6811765141?uo=4",
-      "discovered_at": "2026-12-04T15:04:27.548620411Z"
-    },
-    {
-      "itunes_id": 6738282698,
-      "title": "RCS - Real Combat Simulator",
-      "developer": "RORTOS SRL",
-      "category": "Simulation",
-      "genres": [
-        "Simulation",
-        "Games",
-        "Racing"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/c4/c1/fac4c101-770d-fe0d-db12-37d8602f3999/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 4.1,
-      "rating_count": 107,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/rcs-real-combat-simulator/id6738282698?uo=4",
-      "discovered_at": "2026-12-04T13:38:22.668013027Z"
-    },
-    {
-      "itunes_id": 432729995,
-      "title": "My First ABC's Learn & Play",
-      "developer": "dante chu",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/8b/2d/a5/8b2da54d-aab6-f800-89a7-37627c1707b7/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/my-first-abcs-learn-play/id432729995?uo=4",
-      "discovered_at": "2026-12-04T13:36:02.140333Z"
-    },
-    {
-      "itunes_id": 1450485691,
-      "title": "Animals Color & Draw for kids",
-      "developer": "duytu tran",
-      "category": "Education",
-      "genres": [
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/5f/3c/f95f3c9f-d656-f208-2822-8d6d03cffa69/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/animals-color-draw-for-kids/id1450485691?uo=4",
-      "discovered_at": "2026-12-04T13:21:40.876464Z"
-    },
-    {
-      "itunes_id": 430617087,
-      "title": "Ski Dice",
-      "developer": "Send It Apps LLC",
-      "category": "Sports",
-      "genres": [
-        "Sports",
-        "Games",
-        "Sports"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/59/30/c55930dd-fa5b-6c53-6f3d-62bbb2274b3a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/ski-dice/id430617087?uo=4",
-      "discovered_at": "2026-12-04T12:45:07.179943Z"
-    },
-    {
-      "itunes_id": 6816547769,
-      "title": "Cloudfull: Go Scroll Yourself",
-      "developer": "Marshall Ross",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/9f/14/969f1490-2d6f-6fa9-eb06-a1aa8a96d2a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 4,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 87.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/cloudfull-go-scroll-yourself/id6816547769?uo=4",
-      "discovered_at": "2026-12-04T12:39:05.165637760Z"
-    },
-    {
-      "itunes_id": 654444242,
-      "title": "DayCalc Pro - Note Calculator",
-      "developer": "良峰 侯",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/3f/fb/3b3ffb1f-efa3-cd16-7394-f289111dafbe/AppIcon-Pro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 4.7,
-      "rating_count": 183,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E8%AE%A1%E7%AE%97%E5%99%A8-pro-%E7%9C%9F%E4%BA%BA%E8%AF%AD%E9%9F%B3%E5%92%8C%E5%8D%95%E4%BD%8D%E6%8D%A2%E7%AE%97%E5%99%A8/id654444242?uo=4",
-      "discovered_at": "2026-12-04T12:29:30.219586153Z"
-    },
-    {
-      "itunes_id": 6810757660,
-      "title": "Next: To Do List",
-      "developer": "Stasis Software LLC",
-      "category": "Productivity",
-      "genres": [
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/59/78/cd597825-83b4-3183-98eb-428c34d1b8bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.5,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/next-to-do-list/id6810757660?uo=4",
-      "discovered_at": "2026-12-04T12:24:15.536554Z"
-    },
-    {
-      "itunes_id": 659524158,
-      "title": "Casting ATL Casting Call Jobs",
-      "developer": "LiveDataLink LLC",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/ca/be/dd/cabedd4b-8b11-0deb-86ba-e8087015936a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-      "rating": 3.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/casting-atl-casting-call-jobs/id659524158?uo=4",
-      "discovered_at": "2026-12-04T11:56:57.433034Z"
-    },
-    {
-      "itunes_id": 818394449,
-      "title": "Timeline - World history",
-      "developer": "子浩 张",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/b7/a6/ec/b7a6ec8f-0fe7-2917-0aaf-237ee83bb763/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-      "rating": 2.1,
-      "rating_count": 7,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 48.99,
-      "old_price_cny": 28.0,
-      "store_url": "https://apps.apple.com/us/app/timeline-world-history/id818394449?uo=4",
-      "discovered_at": "2026-12-04T11:42:25.152647835Z"
-    },
-    {
-      "itunes_id": 6474518648,
-      "title": "Hex Calculator App",
-      "developer": "H Valeur",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a2/e3/44/a2e344e2-ba6d-0062-3e93-d6322710ff87/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/hex-calculator-app/id6474518648?uo=4",
-      "discovered_at": "2026-12-04T11:27:46.112556Z"
-    },
-    {
-      "itunes_id": 1642325772,
-      "title": "touchnotesPro: Notes & PDF",
-      "developer": "广东新空电子科技股份有限公司",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/e8/d6/19e8d683-942d-97a4-791a-d15db1dffc1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 2.5,
-      "rating_count": 4,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 100.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E4%BA%AB%E5%81%9A%E7%AC%94%E8%AE%B0-%E6%89%8B%E5%86%99%E7%AC%94%E8%AE%B0%E4%B8%8Epdf/id1642325772?uo=4",
-      "discovered_at": "2026-12-04T10:47:55.065285Z"
-    },
-    {
-      "itunes_id": 1535281810,
-      "title": "200OK - API Monitoring Widget",
-      "developer": "Yuantong Lu",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/1c/19/6b1c1916-9cc3-bac4-2df0-a9975c746471/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/200ok-api-monitoring-widget/id1535281810?uo=4",
-      "discovered_at": "2026-12-04T10:46:42.958630Z"
-    },
-    {
-      "itunes_id": 6756138521,
-      "title": "ParaGraph3D",
-      "developer": "Mustafa Cans?z",
-      "category": "Utilities",
-      "genres": [
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/40/d7/9240d724-743d-522d-e52a-41ebe442b482/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/paragraph3d/id6756138521?uo=4",
-      "discovered_at": "2026-12-04T10:44:03.342770Z"
-    },
-    {
-      "itunes_id": 6757993913,
-      "title": "Panda Trans: PDF & Voice OCR",
-      "developer": "yu liu",
-      "category": "Utilities",
-      "genres": [
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/a1/25/e1a125e4-3472-7a4a-ccb9-5e144f28fb67/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 48.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%86%8A%E7%8C%AB%E7%BF%BB%E8%AF%91-pdf%E6%96%87%E6%A1%A3%E6%8B%8D%E7%85%A7%E8%AF%AD%E9%9F%B3%E5%90%8C%E5%A3%B0%E4%BC%A0%E8%AF%91%E7%A6%BB%E7%BA%BF%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B/id6757993913?uo=4",
-      "discovered_at": "2026-12-04T10:43:31.334256Z"
-    },
-    {
-      "itunes_id": 6758732124,
-      "title": "Reclaim Scroll Detox",
-      "developer": "Reza Firouzbakht",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/6d/3a/ef6d3ae5-975e-c89a-632c-0ad70a24586d/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 2.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 126.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/reclaim-scroll-detox/id6758732124?uo=4",
-      "discovered_at": "2026-12-04T10:43:01.198770Z"
-    },
-    {
-      "itunes_id": 968903325,
-      "title": "Seqnce",
-      "developer": "Carlos Chaparro",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/9f/cfcc9f71-9a87-72ab-ec54-dbcc2acd005f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/seqnce/id968903325?uo=4",
-      "discovered_at": "2026-12-04T10:40:07.860043Z"
-    },
-    {
-      "itunes_id": 6751517903,
-      "title": "Triangle Peg Solitaire",
-      "developer": "H Valeur",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Games",
-        "Puzzle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/60/7f/eb607f91-6f38-98e5-a712-4044ae85124f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/triangle-peg-solitaire/id6751517903?uo=4",
-      "discovered_at": "2026-12-04T10:37:37.356888Z"
-    },
-    {
-      "itunes_id": 570384149,
-      "title": "JPG to PDF Converter",
-      "developer": "方成 印",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/97/65/1c9765e3-b4e6-adfd-49e0-539005b27e71/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 87.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/jpg-%E8%BD%AC-pdf-%E8%BD%AC%E6%8D%A2%E5%99%A8/id570384149?mt=12&uo=4",
-      "discovered_at": "2026-12-04T10:37:15.535033Z"
-    },
-    {
-      "itunes_id": 1490871014,
-      "title": "COCA词频单词",
-      "developer": "坤 徐",
-      "category": "Education",
-      "genres": [
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/d8/f3/85d8f370-c08a-80ff-dd7a-bd2c70189395/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/coca%E8%AF%8D%E9%A2%91%E5%8D%95%E8%AF%8D/id1490871014?uo=4",
-      "discovered_at": "2026-12-04T10:34:22.276346Z"
-    },
-    {
-      "itunes_id": 6470699979,
-      "title": "Arithmetic Calculators",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cc/0a/cd/cc0acd7f-525e-297a-a2d3-22291d0fc28d/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/arithmetic-calculators/id6470699979?uo=4",
-      "discovered_at": "2026-12-04T10:34:13.293750Z"
-    },
-    {
-      "itunes_id": 1048431763,
-      "title": "Ad Buster - The Ad Blocker",
-      "developer": "ZODTTD LLC",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/6e/b4/536eb47c-0f86-7a38-d366-fe27718c194a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.1,
-      "rating_count": 168,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/ad-buster-the-ad-blocker/id1048431763?uo=4",
-      "discovered_at": "2026-12-04T10:23:44.891377834Z"
-    },
-    {
-      "itunes_id": 1217721095,
-      "title": "Day Diary: AI Voice Journal",
-      "developer": "AJ Amen",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/3b/36/f33b36b5-4ad7-e855-4992-453a8ad90ef9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 3.8,
-      "rating_count": 6,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/day-diary-ai-voice-journal/id1217721095?uo=4",
-      "discovered_at": "2026-12-04T10:21:37.774933Z"
-    },
-    {
-      "itunes_id": 6762579598,
-      "title": "LLM Builder Kit - Hands-On LLM",
-      "developer": "Yuhsiu Lai",
-      "category": "Developer Tools",
-      "genres": [
-        "Developer Tools",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/bb/a7/d9bba7cb-d53b-1955-1b65-44d8f6ab3f2c/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/llm-builder-kit-hands-on-llm/id6762579598?uo=4",
-      "discovered_at": "2026-12-04T10:17:57.917186Z"
-    },
-    {
-      "itunes_id": 1631759074,
-      "title": "ggT",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/e4/b2/b1/e4b2b156-0935-2913-1330-e95afb85a179/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/ggt/id1631759074?uo=4",
-      "discovered_at": "2026-12-04T10:15:32.520440Z"
-    },
-    {
-      "itunes_id": 1157494807,
-      "title": "Grandpa's Toy Shop",
-      "developer": "Fairlady Media",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education",
-        "Family"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/f8/18/c4f8183b-58a9-f03a-eb6e-de20965a907a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 4.0,
-      "rating_count": 10,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%88%B7%E7%88%B7%E7%9A%84%E7%8E%A9%E5%85%B7%E5%BA%97/id1157494807?uo=4",
-      "discovered_at": "2026-12-04T10:14:05.049283583Z"
-    },
-    {
-      "itunes_id": 6747086924,
-      "title": "Math Nexus",
-      "developer": "Sergey Malugin",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education",
-        "Puzzle",
-        "Board"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/5a/08/5a5a08a3-134a-be7a-0f26-b7ddf5749b6a/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/math-nexus/id6747086924?uo=4",
-      "discovered_at": "2026-12-04T09:53:24.674876Z"
-    },
-    {
-      "itunes_id": 6749028574,
-      "title": "Hale Mahina",
-      "developer": "H Valeur",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Travel"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/1e/d0/a01ed063-c193-8883-1917-05dbcf6bf4ee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/hale-mahina/id6749028574?uo=4",
-      "discovered_at": "2026-12-04T09:26:07.832981557Z"
-    },
-    {
-      "itunes_id": 505904421,
-      "title": "AirDisk Pro: Photo Transfer",
-      "developer": "Felix Yew",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/19/e5/2419e5ce-4129-6922-e590-0330fd17ad15/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 4.6,
-      "rating_count": 1123,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/airdisk-pro-%E6%97%A0%E7%BA%BF%E7%85%A7%E7%89%87%E4%BC%A0%E8%BE%93/id505904421?uo=4",
-      "discovered_at": "2026-12-04T08:01:36.786627645Z"
-    },
-    {
-      "itunes_id": 1350440079,
-      "title": "HourDrive",
-      "developer": "Central Ad",
-      "category": "Utilities",
-      "genres": [
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/88/93/d188933c-9f8f-7f45-f601-ce087240d9dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/hourdrive/id1350440079?uo=4",
-      "discovered_at": "2026-12-04T08:00:22.780155Z"
-    },
-    {
-      "itunes_id": 6566180433,
-      "title": "Dotted Lines - Snake",
-      "developer": "Oscar Tsang",
-      "category": "Casual",
-      "genres": [
-        "Casual",
-        "Games",
-        "Puzzle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/46/71/ad4671fe-608c-f618-c8cb-a255358e7b12/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 74.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E8%99%9A%E7%BA%BF%E5%A4%A7%E9%A3%9F%E8%9B%87/id6566180433?uo=4",
-      "discovered_at": "2026-12-04T07:40:14.074700Z"
-    },
-    {
-      "itunes_id": 6748296105,
-      "title": "M5 Tank - ForeverBattle BaseTD",
-      "developer": "Oscar Tsang",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/57/a7/0057a772-47e8-c29f-f922-e68ff08d9921/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 151.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/m5%E8%B6%85%E7%BA%A7%E5%9D%A6%E5%85%8B-%E7%BB%8F%E5%85%B8%E7%8E%A9%E6%B3%95%E5%8E%9F%E6%B1%81%E5%8E%9F%E5%91%B3/id6748296105?uo=4",
-      "discovered_at": "2026-12-04T07:37:37.177304Z"
-    },
-    {
-      "itunes_id": 6765886973,
-      "title": "FairSpin",
-      "developer": "贺 周",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Lifestyle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/17/92/bc179218-49fc-704e-3734-b8cfab526b4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/fairspin/id6765886973?uo=4",
-      "discovered_at": "2026-12-04T07:30:44.759312Z"
-    },
-    {
-      "itunes_id": 6782778566,
-      "title": "KinetBrief: AI Meeting Notes",
-      "developer": "俊杰 沈",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Business"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6a/43/626a43ac-8951-6d79-ca0a-862f7d333ff0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 87.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/kinetbrief-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81/id6782778566?uo=4",
-      "discovered_at": "2026-12-04T07:28:11.099545003Z"
-    },
-    {
-      "itunes_id": 6478880719,
-      "title": "Numdactle",
-      "developer": "H Valeur",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Games",
-        "Puzzle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/60/69/aa/6069aa94-2d6e-45ff-9fbb-dcd7a787af82/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/numdactle/id6478880719?uo=4",
-      "discovered_at": "2026-12-04T07:24:50.398409Z"
-    },
-    {
-      "itunes_id": 6478331554,
-      "title": "Grizzle",
-      "developer": "H Valeur",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Games",
-        "Education",
-        "Puzzle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/aa/9d/4baa9d00-3a97-f894-23cd-d4412d6c5bc2/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/grizzle/id6478331554?uo=4",
-      "discovered_at": "2026-12-04T07:24:26.002895Z"
-    },
-    {
-      "itunes_id": 931188326,
-      "title": "DayCost Pro - Personal Finance",
-      "developer": "良峰 侯",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Finance"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/51/0f/ef510f23-f22c-d774-f3e4-8c660e0a342f/ProAppIcon-0-1x_U007epad-0-1-0-85-220-0.png/100x100bb.jpg",
-      "rating": 4.5,
-      "rating_count": 203,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/daycost/id931188326?uo=4",
-      "discovered_at": "2026-12-04T06:43:31.431922953Z"
-    },
-    {
-      "itunes_id": 1358850698,
-      "title": "HexWars Arena",
-      "developer": "Byte Brush Software LLC",
-      "category": "Strategy",
-      "genres": [
-        "Strategy",
-        "Games",
-        "Entertainment",
-        "Board"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9e/84/ee/9e84ee35-6227-511d-9d13-73de2fc71284/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-      "rating": 4.3,
-      "rating_count": 3,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/hexwars-arena/id1358850698?uo=4",
-      "discovered_at": "2026-12-04T06:42:37.048710Z"
-    },
-    {
-      "itunes_id": 6470418500,
-      "title": "Mini Games Studio",
-      "developer": "LiveDataLink LLC",
-      "category": "Casual",
-      "genres": [
-        "Casual",
-        "Games",
-        "Word",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/23/bf/0e/23bf0e89-c2b3-0b93-cd0d-411da0a4faa0/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-      "rating": 4.0,
-      "rating_count": 3,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/mini-games-studio/id6470418500?uo=4",
-      "discovered_at": "2026-12-04T06:24:10.382911847Z"
-    }
-  ]
+  {
+   "itunes_id": 6770349146,
+   "title": "Middle Ages Throne Game",
+   "developer": "Nicholas Bouch",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Simulation",
+    "Games",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/db/06/f2db06d1-bb8f-4482-143e-344741e58c39/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/middle-ages-throne-game/id6770349146?uo=4",
+   "discovered_at": "2026-12-05T02:10:23.743969228Z"
+  },
+  {
+   "itunes_id": 1612882454,
+   "title": "Music Practice Journal",
+   "developer": "Nicholas Wylie",
+   "category": "Productivity",
+   "genres": [
+    "Productivity",
+    "Music"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/dd/23/4ddd23fb-05f7-94b4-15e5-c465fb08e16d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+   "rating": 4.7,
+   "rating_count": 7,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/music-practice-journal/id1612882454?uo=4",
+   "discovered_at": "2026-12-05T02:08:10.951914762Z"
+  },
+  {
+   "itunes_id": 6835934758,
+   "title": "SonoHush: Focus & White Noise",
+   "developer": "Hangzhou Wenxu Interactive Technology Co., Ltd",
+   "category": "Productivity",
+   "genres": [
+    "Productivity",
+    "Music"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/98/da/c198dade-3133-c0fb-f27d-b355de639396/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/sonohush-focus-white-noise/id6835934758?uo=4",
+   "discovered_at": "2026-12-05T01:42:01.021994864Z"
+  },
+  {
+   "itunes_id": 481170005,
+   "title": "MathStudio Express",
+   "developer": "Pomegranate Apps LLC",
+   "category": "Education",
+   "genres": [
+    "Education",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/b6/05/20b60578-d0b4-5f05-e286-333372b527f8/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 61.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/mathstudio-express/id481170005?mt=12&uo=4",
+   "discovered_at": "2026-12-05T00:30:23.439940272Z"
+  },
+  {
+   "itunes_id": 6799608995,
+   "title": "Quadrivium: Logic Squares",
+   "developer": "Tobias Reithmeier",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Education",
+    "Puzzle",
+    "Board"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/53/b9/aa53b984-b3da-5a44-f6bd-ac9528e9ef5d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/quadrivium-logic-squares/id6799608995?uo=4",
+   "discovered_at": "2026-12-05T00:00:29.446116071Z"
+  },
+  {
+   "itunes_id": 6761734350,
+   "title": "Tsugi: Zen Dominosa Puzzle",
+   "developer": "Tobias Reithmeier",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Entertainment",
+    "Board"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/74/64/d074641a-bf28-fcd9-8487-45e04338d924/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/tsugi-zen-dominosa-puzzle/id6761734350?uo=4",
+   "discovered_at": "2026-12-04T22:45:37.854059910Z"
+  },
+  {
+   "itunes_id": 6817357562,
+   "title": "Uair: Timesheet & Time Tracker",
+   "developer": "Craig Hamilton",
+   "category": "Productivity",
+   "genres": [
+    "Productivity",
+    "Business"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7b/8b/537b8bad-f502-ac2e-9840-28d6ac28e318/Uair-0-0-85-220-0-6-0-2x.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 126.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/uair-timesheet-time-tracker/id6817357562?mt=12&uo=4",
+   "discovered_at": "2026-12-04T21:58:32.516402280Z"
+  },
+  {
+   "itunes_id": 6787053879,
+   "title": "FloatWatch - Stock Ticker",
+   "developer": "玮 王",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/b8/44/46b844c1-78d3-06c2-2ff0-6da4706a45e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/floatwatch-%E7%81%B5%E5%8A%A8%E5%B2%9B-%E6%82%AC%E6%B5%AE%E7%AA%97%E7%9B%AF%E7%9B%98/id6787053879?uo=4",
+   "discovered_at": "2026-12-04T21:44:31.490415610Z"
+  },
+  {
+   "itunes_id": 6803537509,
+   "title": "FitCheck - AI Stylist",
+   "developer": "Ona Pacholo Asis",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Photo & Video"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/69/86/7b69866a-4123-c9fd-c3d5-5f64855377f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 25.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/fitcheck-ai-stylist/id6803537509?uo=4",
+   "discovered_at": "2026-12-04T21:30:10.796790053Z"
+  },
+  {
+   "itunes_id": 1073031404,
+   "title": "Super Video Enhancer",
+   "developer": "AnyMP4 Studio",
+   "category": "Photo & Video",
+   "genres": [
+    "Photo & Video",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/ad/5e/47ad5e52-54dd-dd6f-0d6e-54326c747985/app_mac_store.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 201.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E8%A7%86%E9%A2%91%E5%A2%9E%E5%BC%BA%E5%99%A8/id1073031404?mt=12&uo=4",
+   "discovered_at": "2026-12-04T20:33:46.295535Z"
+  },
+  {
+   "itunes_id": 6744131057,
+   "title": "GPS Area Measure",
+   "developer": "Le Giang Nam",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Business"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/95/93/679593ae-842d-ccaf-48fc-cd640b9e92e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+   "rating": 4.8,
+   "rating_count": 25,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 61.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/gps-area-measure/id6744131057?uo=4",
+   "discovered_at": "2026-12-04T19:55:22.287757102Z"
+  },
+  {
+   "itunes_id": 1587556593,
+   "title": "Mínimo común múltiplo",
+   "developer": "H Valeur",
+   "category": "Reference",
+   "genres": [
+    "Reference",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/00/9e/3d/009e3dd3-7f5a-d961-efe0-1353e15721c9/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/m%C3%ADnimo-com%C3%BAn-m%C3%BAltiplo/id1587556593?uo=4",
+   "discovered_at": "2026-12-04T19:15:54.129035332Z"
+  },
+  {
+   "itunes_id": 1422614599,
+   "title": "Word Search Games PRO",
+   "developer": "Michal Sajban",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Word",
+    "Puzzle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/28/fb/9d28fbd8-491c-a00b-e7dc-cd0052549c0d/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 2,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/word-search-games-pro/id1422614599?uo=4",
+   "discovered_at": "2026-12-04T19:10:51.231049Z"
+  },
+  {
+   "itunes_id": 1456825257,
+   "title": "US Fetal",
+   "developer": "Jose Rogelio Cruz Martinez",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Medical"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5f/60/2f/5f602f91-6e7c-a399-d37d-4f80764ce686/AppIcon-0-1x_U007emarketing-0-0-85-220-0-10.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 131.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/us-fetal/id1456825257?uo=4",
+   "discovered_at": "2026-12-04T17:33:48.705848Z"
+  },
+  {
+   "itunes_id": 6824129087,
+   "title": "NextMAX",
+   "developer": "H Valeur",
+   "category": "Navigation",
+   "genres": [
+    "Navigation",
+    "Travel"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ed/e7/cfede703-8fbd-87fb-e35a-774dd89ec6e0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 2,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/nextmax/id6824129087?uo=4",
+   "discovered_at": "2026-12-04T17:23:16.713151252Z"
+  },
+  {
+   "itunes_id": 1631759286,
+   "title": "kgV",
+   "developer": "H Valeur",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/53/15/2b/53152b26-1121-73a6-ba06-134d759c0996/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/kgv/id1631759286?uo=4",
+   "discovered_at": "2026-12-04T17:21:26.336636Z"
+  },
+  {
+   "itunes_id": 1572012661,
+   "title": "Least Common Multiple (LCM)",
+   "developer": "H Valeur",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/6b/0e/1b6b0e90-92c7-d7d5-21b6-e7cf38fc5c81/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/least-common-multiple-lcm/id1572012661?uo=4",
+   "discovered_at": "2026-12-04T17:17:57.317039712Z"
+  },
+  {
+   "itunes_id": 6832136677,
+   "title": "Remind & Record",
+   "developer": "H Valeur",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/c4/d3/71c4d373-6fab-f74b-4d6d-44889543fbed/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/remind-record/id6832136677?uo=4",
+   "discovered_at": "2026-12-04T17:16:31.781346050Z"
+  },
+  {
+   "itunes_id": 1587501767,
+   "title": "Escape from Crimson Manor Ep.1",
+   "developer": "MediaCity Games",
+   "category": "Adventure",
+   "genres": [
+    "Adventure",
+    "Games",
+    "Puzzle"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/25/4d/f5254dcd-a00d-be1b-339e-02ee652126c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 3.7,
+   "rating_count": 62,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/escape-from-crimson-manor-ep-1/id1587501767?uo=4",
+   "discovered_at": "2026-12-04T16:58:02.935961700Z"
+  },
+  {
+   "itunes_id": 6780187316,
+   "title": "FlyWorld - 3D City Flight Tour",
+   "developer": "Goateraction",
+   "category": "Travel",
+   "genres": [
+    "Travel",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f9/2d/74f92db8-3c1c-c712-8589-33e3bb82d07b/FlyWorld-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 61.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/flyworld-3d%E5%9F%8E%E5%B8%82%E9%A3%9E%E8%A1%8C%E6%B8%B8%E8%A7%88/id6780187316?uo=4",
+   "discovered_at": "2026-12-04T16:40:58.106777135Z"
+  },
+  {
+   "itunes_id": 1374808445,
+   "title": "AnyMP4 HEIC to JPG Converter",
+   "developer": "AnyMP4 Studio",
+   "category": "Developer Tools",
+   "genres": [
+    "Developer Tools",
+    "Photo & Video"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/06/eb/db/06ebdb85-7876-bf70-9e4c-7f3dce6d92c0/app_mac_store.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 61.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/anymp4-heic%E5%88%B0jpg%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%E5%99%A8/id1374808445?mt=12&uo=4",
+   "discovered_at": "2026-12-04T16:20:41.747480Z"
+  },
+  {
+   "itunes_id": 890932971,
+   "title": "8bitWar: Origins",
+   "developer": "Rosendahl Software AB",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Action",
+    "Games"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/49/49/c4/4949c478-d4a0-97ca-9af9-ca684ab0dd42/mzl.kfvgmlni.png/100x100bb.jpg",
+   "rating": 4.7,
+   "rating_count": 195,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/8bitwar-origins/id890932971?uo=4",
+   "discovered_at": "2026-12-04T15:42:04.596579258Z"
+  },
+  {
+   "itunes_id": 1222681359,
+   "title": "RC Car SetUp Wizard",
+   "developer": "Michal Boor",
+   "category": "Sports",
+   "genres": [
+    "Sports",
+    "Utilities"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/08/bc/8608bcd6-74dc-2179-4ef3-7486093f6a09/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+   "rating": 3.7,
+   "rating_count": 3,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/rc-car-setup-wizard/id1222681359?uo=4",
+   "discovered_at": "2026-12-04T15:31:45.260688Z"
+  },
+  {
+   "itunes_id": 1327939044,
+   "title": "Axolotta",
+   "developer": "Renate Wuenschl",
+   "category": "Stickers",
+   "genres": [
+    "Stickers"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/0c/25/2b0c25b8-2225-368b-9506-c0768fa576e5/iMessage_App_Icon-0-0-1x_U007emarketing-0-85-181.png/100x100bb.jpg",
+   "rating": 1.0,
+   "rating_count": 1,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/axolotta/id1327939044?uo=4",
+   "discovered_at": "2026-12-04T15:07:01.534183Z"
+  },
+  {
+   "itunes_id": 6811765141,
+   "title": "Hedgehog Brew – Coffee Journal",
+   "developer": "灿耿 陈",
+   "category": "Food & Drink",
+   "genres": [
+    "Food & Drink"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/c3/ce/e3c3cea5-dcdf-4189-82bb-96e1652b07a6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E5%88%BA%E7%8C%AC%E5%92%96%E5%95%A1/id6811765141?uo=4",
+   "discovered_at": "2026-12-04T15:04:27.548620411Z"
+  },
+  {
+   "itunes_id": 6738282698,
+   "title": "RCS - Real Combat Simulator",
+   "developer": "RORTOS SRL",
+   "category": "Simulation",
+   "genres": [
+    "Simulation",
+    "Games",
+    "Racing"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/c4/c1/fac4c101-770d-fe0d-db12-37d8602f3999/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 4.1,
+   "rating_count": 107,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/rcs-real-combat-simulator/id6738282698?uo=4",
+   "discovered_at": "2026-12-04T13:38:22.668013027Z"
+  },
+  {
+   "itunes_id": 432729995,
+   "title": "My First ABC's Learn & Play",
+   "developer": "dante chu",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/8b/2d/a5/8b2da54d-aab6-f800-89a7-37627c1707b7/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/my-first-abcs-learn-play/id432729995?uo=4",
+   "discovered_at": "2026-12-04T13:36:02.140333Z"
+  },
+  {
+   "itunes_id": 1450485691,
+   "title": "Animals Color & Draw for kids",
+   "developer": "duytu tran",
+   "category": "Education",
+   "genres": [
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/5f/3c/f95f3c9f-d656-f208-2822-8d6d03cffa69/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/animals-color-draw-for-kids/id1450485691?uo=4",
+   "discovered_at": "2026-12-04T13:21:40.876464Z"
+  },
+  {
+   "itunes_id": 430617087,
+   "title": "Ski Dice",
+   "developer": "Send It Apps LLC",
+   "category": "Sports",
+   "genres": [
+    "Sports",
+    "Games",
+    "Sports"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/59/30/c55930dd-fa5b-6c53-6f3d-62bbb2274b3a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 4.0,
+   "rating_count": 1,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/ski-dice/id430617087?uo=4",
+   "discovered_at": "2026-12-04T12:45:07.179943Z"
+  },
+  {
+   "itunes_id": 6816547769,
+   "title": "Cloudfull: Go Scroll Yourself",
+   "developer": "Marshall Ross",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Photo & Video"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/9f/14/969f1490-2d6f-6fa9-eb06-a1aa8a96d2a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 4,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 87.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/cloudfull-go-scroll-yourself/id6816547769?uo=4",
+   "discovered_at": "2026-12-04T12:39:05.165637760Z"
+  },
+  {
+   "itunes_id": 654444242,
+   "title": "DayCalc Pro - Note Calculator",
+   "developer": "良峰 侯",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/3f/fb/3b3ffb1f-efa3-cd16-7394-f289111dafbe/AppIcon-Pro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+   "rating": 4.7,
+   "rating_count": 183,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E8%AE%A1%E7%AE%97%E5%99%A8-pro-%E7%9C%9F%E4%BA%BA%E8%AF%AD%E9%9F%B3%E5%92%8C%E5%8D%95%E4%BD%8D%E6%8D%A2%E7%AE%97%E5%99%A8/id654444242?uo=4",
+   "discovered_at": "2026-12-04T12:29:30.219586153Z"
+  },
+  {
+   "itunes_id": 6810757660,
+   "title": "Next: To Do List",
+   "developer": "Stasis Software LLC",
+   "category": "Productivity",
+   "genres": [
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/59/78/cd597825-83b4-3183-98eb-428c34d1b8bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 4.5,
+   "rating_count": 2,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 61.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/next-to-do-list/id6810757660?uo=4",
+   "discovered_at": "2026-12-04T12:24:15.536554Z"
+  },
+  {
+   "itunes_id": 659524158,
+   "title": "Casting ATL Casting Call Jobs",
+   "developer": "LiveDataLink LLC",
+   "category": "Reference",
+   "genres": [
+    "Reference",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/ca/be/dd/cabedd4b-8b11-0deb-86ba-e8087015936a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+   "rating": 3.0,
+   "rating_count": 2,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/casting-atl-casting-call-jobs/id659524158?uo=4",
+   "discovered_at": "2026-12-04T11:56:57.433034Z"
+  },
+  {
+   "itunes_id": 818394449,
+   "title": "Timeline - World history",
+   "developer": "子浩 张",
+   "category": "Reference",
+   "genres": [
+    "Reference",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/b7/a6/ec/b7a6ec8f-0fe7-2917-0aaf-237ee83bb763/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+   "rating": 2.1,
+   "rating_count": 7,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 48.99,
+   "old_price_cny": 28.0,
+   "store_url": "https://apps.apple.com/us/app/timeline-world-history/id818394449?uo=4",
+   "discovered_at": "2026-12-04T11:42:25.152647835Z"
+  },
+  {
+   "itunes_id": 6474518648,
+   "title": "Hex Calculator App",
+   "developer": "H Valeur",
+   "category": "Reference",
+   "genres": [
+    "Reference",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a2/e3/44/a2e344e2-ba6d-0062-3e93-d6322710ff87/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/hex-calculator-app/id6474518648?uo=4",
+   "discovered_at": "2026-12-04T11:27:46.112556Z"
+  },
+  {
+   "itunes_id": 1642325772,
+   "title": "touchnotesPro: Notes & PDF",
+   "developer": "广东新空电子科技股份有限公司",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/e8/d6/19e8d683-942d-97a4-791a-d15db1dffc1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 2.5,
+   "rating_count": 4,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 100.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E4%BA%AB%E5%81%9A%E7%AC%94%E8%AE%B0-%E6%89%8B%E5%86%99%E7%AC%94%E8%AE%B0%E4%B8%8Epdf/id1642325772?uo=4",
+   "discovered_at": "2026-12-04T10:47:55.065285Z"
+  },
+  {
+   "itunes_id": 1535281810,
+   "title": "200OK - API Monitoring Widget",
+   "developer": "Yuantong Lu",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Developer Tools"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/1c/19/6b1c1916-9cc3-bac4-2df0-a9975c746471/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/200ok-api-monitoring-widget/id1535281810?uo=4",
+   "discovered_at": "2026-12-04T10:46:42.958630Z"
+  },
+  {
+   "itunes_id": 6756138521,
+   "title": "ParaGraph3D",
+   "developer": "Mustafa Cans?z",
+   "category": "Utilities",
+   "genres": [
+    "Utilities"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/40/d7/9240d724-743d-522d-e52a-41ebe442b482/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/paragraph3d/id6756138521?uo=4",
+   "discovered_at": "2026-12-04T10:44:03.342770Z"
+  },
+  {
+   "itunes_id": 6757993913,
+   "title": "Panda Trans: PDF & Voice OCR",
+   "developer": "yu liu",
+   "category": "Utilities",
+   "genres": [
+    "Utilities"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/a1/25/e1a125e4-3472-7a4a-ccb9-5e144f28fb67/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 48.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E7%86%8A%E7%8C%AB%E7%BF%BB%E8%AF%91-pdf%E6%96%87%E6%A1%A3%E6%8B%8D%E7%85%A7%E8%AF%AD%E9%9F%B3%E5%90%8C%E5%A3%B0%E4%BC%A0%E8%AF%91%E7%A6%BB%E7%BA%BF%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B/id6757993913?uo=4",
+   "discovered_at": "2026-12-04T10:43:31.334256Z"
+  },
+  {
+   "itunes_id": 6758732124,
+   "title": "Reclaim Scroll Detox",
+   "developer": "Reza Firouzbakht",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/6d/3a/ef6d3ae5-975e-c89a-632c-0ad70a24586d/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
+   "rating": 2.0,
+   "rating_count": 1,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 126.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/reclaim-scroll-detox/id6758732124?uo=4",
+   "discovered_at": "2026-12-04T10:43:01.198770Z"
+  },
+  {
+   "itunes_id": 968903325,
+   "title": "Seqnce",
+   "developer": "Carlos Chaparro",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Photo & Video"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/9f/cfcc9f71-9a87-72ab-ec54-dbcc2acd005f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/seqnce/id968903325?uo=4",
+   "discovered_at": "2026-12-04T10:40:07.860043Z"
+  },
+  {
+   "itunes_id": 6751517903,
+   "title": "Triangle Peg Solitaire",
+   "developer": "H Valeur",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Games",
+    "Puzzle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/60/7f/eb607f91-6f38-98e5-a712-4044ae85124f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/triangle-peg-solitaire/id6751517903?uo=4",
+   "discovered_at": "2026-12-04T10:37:37.356888Z"
+  },
+  {
+   "itunes_id": 570384149,
+   "title": "JPG to PDF Converter",
+   "developer": "方成 印",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/97/65/1c9765e3-b4e6-adfd-49e0-539005b27e71/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 87.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/jpg-%E8%BD%AC-pdf-%E8%BD%AC%E6%8D%A2%E5%99%A8/id570384149?mt=12&uo=4",
+   "discovered_at": "2026-12-04T10:37:15.535033Z"
+  },
+  {
+   "itunes_id": 1490871014,
+   "title": "COCA词频单词",
+   "developer": "坤 徐",
+   "category": "Education",
+   "genres": [
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/d8/f3/85d8f370-c08a-80ff-dd7a-bd2c70189395/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/coca%E8%AF%8D%E9%A2%91%E5%8D%95%E8%AF%8D/id1490871014?uo=4",
+   "discovered_at": "2026-12-04T10:34:22.276346Z"
+  },
+  {
+   "itunes_id": 6470699979,
+   "title": "Arithmetic Calculators",
+   "developer": "H Valeur",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cc/0a/cd/cc0acd7f-525e-297a-a2d3-22291d0fc28d/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/arithmetic-calculators/id6470699979?uo=4",
+   "discovered_at": "2026-12-04T10:34:13.293750Z"
+  },
+  {
+   "itunes_id": 1048431763,
+   "title": "Ad Buster - The Ad Blocker",
+   "developer": "ZODTTD LLC",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/6e/b4/536eb47c-0f86-7a38-d366-fe27718c194a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 4.1,
+   "rating_count": 168,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/ad-buster-the-ad-blocker/id1048431763?uo=4",
+   "discovered_at": "2026-12-04T10:23:44.891377834Z"
+  },
+  {
+   "itunes_id": 1217721095,
+   "title": "Day Diary: AI Voice Journal",
+   "developer": "AJ Amen",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/3b/36/f33b36b5-4ad7-e855-4992-453a8ad90ef9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 3.8,
+   "rating_count": 6,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/day-diary-ai-voice-journal/id1217721095?uo=4",
+   "discovered_at": "2026-12-04T10:21:37.774933Z"
+  },
+  {
+   "itunes_id": 6762579598,
+   "title": "LLM Builder Kit - Hands-On LLM",
+   "developer": "Yuhsiu Lai",
+   "category": "Developer Tools",
+   "genres": [
+    "Developer Tools",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/bb/a7/d9bba7cb-d53b-1955-1b65-44d8f6ab3f2c/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/llm-builder-kit-hands-on-llm/id6762579598?uo=4",
+   "discovered_at": "2026-12-04T10:17:57.917186Z"
+  },
+  {
+   "itunes_id": 1631759074,
+   "title": "ggT",
+   "developer": "H Valeur",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Education"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/e4/b2/b1/e4b2b156-0935-2913-1330-e95afb85a179/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/ggt/id1631759074?uo=4",
+   "discovered_at": "2026-12-04T10:15:32.520440Z"
+  },
+  {
+   "itunes_id": 1157494807,
+   "title": "Grandpa's Toy Shop",
+   "developer": "Fairlady Media",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Education",
+    "Family"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/f8/18/c4f8183b-58a9-f03a-eb6e-de20965a907a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 4.0,
+   "rating_count": 10,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E7%88%B7%E7%88%B7%E7%9A%84%E7%8E%A9%E5%85%B7%E5%BA%97/id1157494807?uo=4",
+   "discovered_at": "2026-12-04T10:14:05.049283583Z"
+  },
+  {
+   "itunes_id": 6747086924,
+   "title": "Math Nexus",
+   "developer": "Sergey Malugin",
+   "category": "Games",
+   "genres": [
+    "Games",
+    "Education",
+    "Puzzle",
+    "Board"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/5a/08/5a5a08a3-134a-be7a-0f26-b7ddf5749b6a/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": true,
+   "regions": [
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/us/app/math-nexus/id6747086924?uo=4",
+   "discovered_at": "2026-12-04T09:53:24.674876Z"
+  },
+  {
+   "itunes_id": 6749028574,
+   "title": "Hale Mahina",
+   "developer": "H Valeur",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Travel"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/1e/d0/a01ed063-c193-8883-1917-05dbcf6bf4ee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/hale-mahina/id6749028574?uo=4",
+   "discovered_at": "2026-12-04T09:26:07.832981557Z"
+  },
+  {
+   "itunes_id": 505904421,
+   "title": "AirDisk Pro: Photo Transfer",
+   "developer": "Felix Yew",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Productivity"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/19/e5/2419e5ce-4129-6922-e590-0330fd17ad15/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+   "rating": 4.6,
+   "rating_count": 1123,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/airdisk-pro-%E6%97%A0%E7%BA%BF%E7%85%A7%E7%89%87%E4%BC%A0%E8%BE%93/id505904421?uo=4",
+   "discovered_at": "2026-12-04T08:01:36.786627645Z"
+  },
+  {
+   "itunes_id": 1350440079,
+   "title": "HourDrive",
+   "developer": "Central Ad",
+   "category": "Utilities",
+   "genres": [
+    "Utilities"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/88/93/d188933c-9f8f-7f45-f601-ce087240d9dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/hourdrive/id1350440079?uo=4",
+   "discovered_at": "2026-12-04T08:00:22.780155Z"
+  },
+  {
+   "itunes_id": 6566180433,
+   "title": "Dotted Lines - Snake",
+   "developer": "Oscar Tsang",
+   "category": "Casual",
+   "genres": [
+    "Casual",
+    "Games",
+    "Puzzle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/46/71/ad4671fe-608c-f618-c8cb-a255358e7b12/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 74.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/%E8%99%9A%E7%BA%BF%E5%A4%A7%E9%A3%9F%E8%9B%87/id6566180433?uo=4",
+   "discovered_at": "2026-12-04T07:40:14.074700Z"
+  },
+  {
+   "itunes_id": 6748296105,
+   "title": "M5 Tank - ForeverBattle BaseTD",
+   "developer": "Oscar Tsang",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/57/a7/0057a772-47e8-c29f-f922-e68ff08d9921/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 151.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/m5%E8%B6%85%E7%BA%A7%E5%9D%A6%E5%85%8B-%E7%BB%8F%E5%85%B8%E7%8E%A9%E6%B3%95%E5%8E%9F%E6%B1%81%E5%8E%9F%E5%91%B3/id6748296105?uo=4",
+   "discovered_at": "2026-12-04T07:37:37.177304Z"
+  },
+  {
+   "itunes_id": 6765886973,
+   "title": "FairSpin",
+   "developer": "贺 周",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Lifestyle"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/17/92/bc179218-49fc-704e-3734-b8cfab526b4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 22.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/fairspin/id6765886973?uo=4",
+   "discovered_at": "2026-12-04T07:30:44.759312Z"
+  },
+  {
+   "itunes_id": 6782778566,
+   "title": "KinetBrief: AI Meeting Notes",
+   "developer": "俊杰 沈",
+   "category": "Utilities",
+   "genres": [
+    "Utilities",
+    "Business"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6a/43/626a43ac-8951-6d79-ca0a-862f7d333ff0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 87.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/kinetbrief-%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81/id6782778566?uo=4",
+   "discovered_at": "2026-12-04T07:28:11.099545003Z"
+  },
+  {
+   "itunes_id": 6478880719,
+   "title": "Numdactle",
+   "developer": "H Valeur",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Games",
+    "Puzzle",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/60/69/aa/6069aa94-2d6e-45ff-9fbb-dcd7a787af82/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
+   "rating": 5.0,
+   "rating_count": 1,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/numdactle/id6478880719?uo=4",
+   "discovered_at": "2026-12-04T07:24:50.398409Z"
+  },
+  {
+   "itunes_id": 6478331554,
+   "title": "Grizzle",
+   "developer": "H Valeur",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Games",
+    "Education",
+    "Puzzle"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/aa/9d/4baa9d00-3a97-f894-23cd-d4412d6c5bc2/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
+   "rating": 0,
+   "rating_count": 0,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/grizzle/id6478331554?uo=4",
+   "discovered_at": "2026-12-04T07:24:26.002895Z"
+  },
+  {
+   "itunes_id": 931188326,
+   "title": "DayCost Pro - Personal Finance",
+   "developer": "良峰 侯",
+   "category": "Lifestyle",
+   "genres": [
+    "Lifestyle",
+    "Finance"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/51/0f/ef510f23-f22c-d774-f3e4-8c660e0a342f/ProAppIcon-0-1x_U007epad-0-1-0-85-220-0.png/100x100bb.jpg",
+   "rating": 4.5,
+   "rating_count": 203,
+   "game": false,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 35.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/daycost/id931188326?uo=4",
+   "discovered_at": "2026-12-04T06:43:31.431922953Z"
+  },
+  {
+   "itunes_id": 1358850698,
+   "title": "HexWars Arena",
+   "developer": "Byte Brush Software LLC",
+   "category": "Strategy",
+   "genres": [
+    "Strategy",
+    "Games",
+    "Entertainment",
+    "Board"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9e/84/ee/9e84ee35-6227-511d-9d13-73de2fc71284/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+   "rating": 4.3,
+   "rating_count": 3,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/hexwars-arena/id1358850698?uo=4",
+   "discovered_at": "2026-12-04T06:42:37.048710Z"
+  },
+  {
+   "itunes_id": 6470418500,
+   "title": "Mini Games Studio",
+   "developer": "LiveDataLink LLC",
+   "category": "Casual",
+   "genres": [
+    "Casual",
+    "Games",
+    "Word",
+    "Entertainment"
+   ],
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/23/bf/0e/23bf0e89-c2b3-0b93-cd0d-411da0a4faa0/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+   "rating": 4.0,
+   "rating_count": 3,
+   "game": true,
+   "regions": [
+    "cn",
+    "us"
+   ],
+   "free_type": "app",
+   "iap_title": null,
+   "old_price_usd": 9.99,
+   "old_price_cny": null,
+   "store_url": "https://apps.apple.com/cn/app/mini-games-studio/id6470418500?uo=4",
+   "discovered_at": "2026-12-04T06:24:10.382911847Z"
+  }
+ ]
 }
