@@ -41,7 +41,8 @@
     "email": "",
     "wechat_enabled": false,
     "webhook_enabled": false,
-    "webhook_url": ""
+    "webhook_url": "",
+    "webhook_format": "generic"
   },
   "regions": ["cn", "us"],
   "window_hours": 48
@@ -56,6 +57,7 @@
 | `push.email_enabled` / `push.email` | 邮箱推送开关与收件地址（还需配 SMTP Secrets，见下） |
 | `push.wechat_enabled` | 微信推送开关（由部署者侧桥接消费，见「微信推送」） |
 | `push.webhook_enabled` / `push.webhook_url` | Webhook 开关与地址（可用 Secret 替代，见「Webhook 推送」） |
+| `push.webhook_format` | Webhook 报文格式：`generic`（通用 JSON）/ `feishu`（飞书机器人）/ `dingtalk`（钉钉机器人） |
 | `min_rating`（可选） | 只推评分不低于该值的新增，留空/删除则全推 |
 
 > 页面右上角齿轮进入的**设置页**也有同样的选项：页面设置存在浏览器本地（只影响你自己看页面），
@@ -78,14 +80,29 @@
 ### Webhook 推送
 
 有新增限免时，脚本向 Webhook 地址 POST 一段 JSON（超时 10 秒，失败只警告不影响更新）。
-飞书 / 钉钉 / Slack / Discord / Bark / ntfy / Telegram Bot 等只要能收 JSON 的服务都可直接对接。
 
 **配置方式（二选一）**：
 
 - 在 `config.json` 里设 `push.webhook_enabled: true` 并填 `push.webhook_url`；
 - **或**（推荐，适合公开仓库）在仓库 Secrets 里新增 `WEBHOOK_URL`——脚本优先读环境变量 `WEBHOOK_URL`，不会把地址暴露在公开代码里。
 
-**Payload 示例**：
+**报文格式（`push.webhook_format`，三选一）**：
+
+| 格式 | 说明 |
+| --- | --- |
+| `generic` | 通用 JSON（结构见下方示例），Slack / Discord / Bark / ntfy / Telegram Bot 等只要能收 JSON 的服务都可直接对接 |
+| `feishu` | 飞书自定义机器人格式：`{"msg_type": "text", "content": {"text": <纯文本摘要>}}` |
+| `dingtalk` | 钉钉自定义机器人格式：`{"msgtype": "text", "text": {"content": <纯文本摘要>}}` |
+
+**飞书 / 钉钉机器人怎么建**：在目标群里打开 群设置 → 群机器人 → 添加机器人 → 自定义机器人，
+创建后复制它给出的 Webhook 地址，填到 `push.webhook_url`（或仓库 Secret `WEBHOOK_URL`），
+再把 `push.webhook_format` 改成 `feishu` 或 `dingtalk` 即可。
+
+**加签**：如果机器人启用了「加签」安全校验，把加签密钥配到仓库 Secret **`WEBHOOK_SECRET`**
+（Settings → Secrets and variables → Actions），脚本会自动按各平台规则签名
+（飞书把 `timestamp`/`sign` 放进报文，钉钉拼到 URL 上）。密钥只放 Secret，**不要写进 config.json**。
+
+**Payload 示例（generic 格式）**：
 
 ```json
 {

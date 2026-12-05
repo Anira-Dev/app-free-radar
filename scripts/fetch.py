@@ -16,12 +16,17 @@
 结合 apps.json 的 updated_at 判断是否到期，未到期直接退出（退出码 0）。
 """
 
+import base64
+import hashlib
+import hmac
 import json
 import os
 import re
 import smtplib
 import ssl
 import sys
+import time
+import urllib.parse
 import urllib.request
 import urllib.error
 from datetime import datetime, timedelta, timezone
@@ -293,36 +298,63 @@ def apply_min_rating(items, config):
     return [i for i in items if (i.get("rating") or 0) >= threshold]
 
 
+def _hmac_sha256_b64(key_bytes, msg_bytes):
+    digest = hmac.new(key_bytes, msg_bytes, hashlib.sha256).digest()
+    return base64.b64encode(digest).decode("utf-8")
+
+
 def send_webhook(config, new_items, summary_text):
     push = config.get("push") or {}
     url = os.environ.get("WEBHOOK_URL") or push.get("webhook_url") or ""
     enabled = bool(push.get("webhook_enabled")) or bool(os.environ.get("WEBHOOK_URL"))
     if not enabled or not url:
         return
-    payload = {
-        "event": "new_free_apps",
-        "time": iso_z(now_utc()),
-        "count": len(new_items),
-        "text": summary_text,
-        "items": [
-            {
-                "title": i["title"],
-                "developer": i["developer"],
-                "free_type": i["free_type"],
-                "regions": i["regions"],
-                "old_price_usd": i.get("old_price_usd") or 0.0,
-                "old_price_cny": i.get("old_price_cny"),
-                "store_url": i["store_url"],
-                "icon": i["icon"],
-            }
-            for i in new_items
-        ],
-    }
+    fmt = str(push.get("webhook_format") or "generic").lower()
+    secret = os.environ.get("WEBHOOK_SECRET") or ""
+    if fmt == "feishu":
+        # 飞书自定义机器人：文本消息；加签时 key = "timestamp\nsecret"，msg 为空串
+        payload = {"msg_type": "text", "content": {"text": summary_text}}
+        if secret:
+            ts = str(int(time.time()))
+            sign = _hmac_sha256_b64(("%s\n%s" % (ts, secret)).encode("utf-8"), b"")
+            payload["timestamp"] = ts
+            payload["sign"] = sign
+    elif fmt == "dingtalk":
+        # 钉钉自定义机器人：文本消息；加签参数拼到 URL 查询串上
+        payload = {"msgtype": "text", "text": {"content": summary_text}}
+        if secret:
+            ts = str(int(time.time() * 1000))
+            sign = urllib.parse.quote_plus(_hmac_sha256_b64(
+                secret.encode("utf-8"),
+                ("%s\n%s" % (ts, secret)).encode("utf-8")))
+            sep = "&" if "?" in url else "?"
+            url = "%s%stimestamp=%s&sign=%s" % (url, sep, ts, sign)
+    else:
+        fmt = "generic"
+        payload = {
+            "event": "new_free_apps",
+            "time": iso_z(now_utc()),
+            "count": len(new_items),
+            "text": summary_text,
+            "items": [
+                {
+                    "title": i["title"],
+                    "developer": i["developer"],
+                    "free_type": i["free_type"],
+                    "regions": i["regions"],
+                    "old_price_usd": i.get("old_price_usd") or 0.0,
+                    "old_price_cny": i.get("old_price_cny"),
+                    "store_url": i["store_url"],
+                    "icon": i["icon"],
+                }
+                for i in new_items
+            ],
+        }
     try:
         http_post_json(url, payload, timeout=10,
                        headers={"User-Agent": "app-free-radar-webhook",
                                 "Content-Type": "application/json"})
-        print("[webhook] 已推送 %d 条新增到 %s" % (len(new_items), url))
+        print("[webhook] 已推送 %d 条新增（格式 %s）" % (len(new_items), fmt))
     except Exception as e:  # 失败只警告，不影响主流程
         print("[warn] webhook 推送失败：%s" % e, file=sys.stderr)
 

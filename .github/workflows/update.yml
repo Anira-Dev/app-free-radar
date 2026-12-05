@@ -31,6 +31,8 @@ jobs:
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           # Webhook 推送（可选）：配置后优先于 config.json 里的 webhook_url
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          # Webhook 加签密钥（可选）：飞书 / 钉钉机器人启用加签时配置
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
         run: python3 scripts/fetch.py
 
       - name: Commit & push if changed

@@ -1,1 +1,16 @@
-{"push":{"email":"","email_enabled":false,"webhook_enabled":false,"webhook_url":"","wechat_enabled":false},"refresh_interval_hours":6,"regions":["cn","us"],"window_hours":48}
+{
+  "push": {
+    "email": "",
+    "email_enabled": false,
+    "webhook_enabled": true,
+    "webhook_format": "dingtalk",
+    "webhook_url": "",
+    "wechat_enabled": false
+  },
+  "refresh_interval_hours": 6,
+  "regions": [
+    "cn",
+    "us"
+  ],
+  "window_hours": 48
+}

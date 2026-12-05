@@ -26,7 +26,7 @@
   }
   .radios input{display:none}
   .radios label:has(input:checked){background:var(--green);border-color:var(--green);color:#fff;font-weight:600}
-  input[type="email"],input[type="url"],input[type="number"]{
+  input[type="email"],input[type="url"],input[type="number"],select{
     width:100%;border:1.5px solid #D9DED9;border-radius:10px;padding:10px 12px;font-size:14.5px;
     outline:none;margin-top:8px;background:#FBFBFB;
   }
@@ -97,10 +97,21 @@
     <span class="switch"><input type="checkbox" id="webhookEnabled"><i></i></span>
   </div>
   <input type="url" id="webhookUrl" placeholder="https://… 你的 Webhook 地址">
+  <div class="row">
+    <label for="webhookFormat">Webhook 格式</label>
+  </div>
+  <select id="webhookFormat">
+    <option value="generic">通用 JSON</option>
+    <option value="feishu">飞书机器人</option>
+    <option value="dingtalk">钉钉机器人</option>
+  </select>
   <p class="hint">
-    Webhook 格式：有新增限免时向该地址 POST 一段 JSON，含 <code>text</code> 纯文本摘要
-    （飞书 / 钉钉 / Slack / Discord / Bark / ntfy 等可直接取用）与 <code>items</code> 明细数组。
-    Webhook URL 也可以不写在这里，改用仓库 Secret <code>WEBHOOK_URL</code> 存放（更适合公开仓库，见导出说明）。
+    通用 JSON：有新增限免时向该地址 POST 一段 JSON，含 <code>text</code> 纯文本摘要
+    （Slack / Discord / Bark / ntfy 等可直接取用）与 <code>items</code> 明细数组；
+    飞书 / 钉钉格式则按各自自定义机器人的消息结构发送同一份纯文本摘要。
+    Webhook URL 也可以不写在这里，改用仓库 Secret <code>WEBHOOK_URL</code> 存放（更适合公开仓库，见导出说明）。<br>
+    若你的飞书 / 钉钉机器人启用了「加签」校验，请把加签密钥配到仓库 Secret <code>WEBHOOK_SECRET</code>，
+    <b>不要</b>写进 config.json（仓库代码是公开的，写进去等于泄露密钥）。
   </p>
   <div class="row">
     <label for="minRating">只推高评分（最低评分，可空）</label>
@@ -117,7 +128,7 @@
     这里有两套设置，别搞混：<br>
     ① <b>页面设置</b>（本页点「保存」后）存在你这台设备的浏览器里，只影响你自己打开页面时的刷新与筛选；<br>
     ② <b>config.json</b> 是给仓库里的 GitHub Actions 用的，决定定时抓取间隔和推送开关，需要你把导出的文件提交回仓库才会生效。<br>
-    导出时 Webhook 会带上 <code>webhook_enabled</code> 与 <code>webhook_url</code>；
+    导出时 Webhook 会带上 <code>webhook_enabled</code>、<code>webhook_url</code> 与 <code>webhook_format</code>；
     若仓库是公开的，建议把 URL 留空，改到仓库 Settings → Secrets 里新增 <code>WEBHOOK_URL</code>，脚本会优先读它。
   </p>
   <button class="btn secondary" id="btnExport">导出 config.json</button>
@@ -150,6 +161,7 @@
   document.getElementById("wechatEnabled").checked = !!s.wechatEnabled;
   document.getElementById("webhookEnabled").checked = !!s.webhookEnabled;
   document.getElementById("webhookUrl").value = s.webhookUrl || "";
+  document.getElementById("webhookFormat").value = s.webhookFormat || "generic";
   document.getElementById("minRating").value = s.minRating != null ? s.minRating : "";
 
   function collect(){
@@ -162,6 +174,7 @@
       wechatEnabled: document.getElementById("wechatEnabled").checked,
       webhookEnabled: document.getElementById("webhookEnabled").checked,
       webhookUrl: document.getElementById("webhookUrl").value.trim(),
+      webhookFormat: document.getElementById("webhookFormat").value,
       minRating: minRatingRaw === "" ? null : Number(minRatingRaw)
     };
   }
@@ -183,7 +196,8 @@
         email: c.email,
         wechat_enabled: c.wechatEnabled,
         webhook_enabled: c.webhookEnabled,
-        webhook_url: c.webhookUrl
+        webhook_url: c.webhookUrl,
+        webhook_format: c.webhookFormat
       },
       regions: regions,
       window_hours: 48,
