@@ -1,6 +1,126 @@
 {
-  "first_run": true,
-  "time": "2026-12-05T03:37:36Z",
-  "count": 70,
-  "items": []
+  "first_run": false,
+  "time": "2026-12-05T03:57:25Z",
+  "count": 5,
+  "items": [
+    {
+      "itunes_id": 6760588830,
+      "title": "MilkTeaLover: Bubble Tea Hub",
+      "developer": "WD Studio",
+      "category": "Lifestyle",
+      "genres": [
+        "Lifestyle",
+        "Food & Drink"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/67/13/f467132f-a8fa-17dc-5a5b-06af51cfdb80/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 22.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E5%A5%B6%E8%8C%B6%E6%97%A5%E8%AE%B0-ai-%E8%B4%B4%E7%BA%B8-%E7%B3%96%E5%88%86%E8%BF%BD%E8%B8%AA/id6760588830?uo=4",
+      "discovered_at": "2026-12-05T02:57:17.464705572Z"
+    },
+    {
+      "itunes_id": 6749249367,
+      "title": "Hale Ono Loa",
+      "developer": "H Valeur",
+      "category": "Travel",
+      "genres": [
+        "Travel",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/52/e2/4752e242-9d50-9019-eed0-dfc3fca22e82/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/hale-ono-loa/id6749249367?uo=4",
+      "discovered_at": "2026-12-05T02:53:52.941431137Z"
+    },
+    {
+      "itunes_id": 6788013824,
+      "title": "CyberPalm",
+      "developer": "璐敏 黄",
+      "category": "Utilities",
+      "genres": [
+        "Utilities"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ab/c8/5babc8fa-89b9-a594-e756-d032cf4e8b94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E8%B5%9B%E5%8D%9A%E6%89%8B/id6788013824?uo=4",
+      "discovered_at": "2026-12-05T02:42:25.217924Z"
+    },
+    {
+      "itunes_id": 6741576760,
+      "title": "ABV Calculator: Brew & Distill",
+      "developer": "晨阳 段",
+      "category": "Food & Drink",
+      "genres": [
+        "Food & Drink"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/7f/cd/e27fcd67-83a3-630a-5e5b-76745ef736b3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E9%85%92%E7%B2%BE%E5%BA%A6%E8%AE%A1%E7%AE%97%E5%99%A8-%E7%99%BD%E9%85%92%E9%99%8D%E5%BA%A6-%E7%B3%96%E5%BA%A6%E6%8D%A2%E7%AE%97/id6741576760?uo=4",
+      "discovered_at": "2026-12-05T02:32:50.415736Z"
+    },
+    {
+      "itunes_id": 6782980415,
+      "title": "KanjiWend: Learn Japanese",
+      "developer": "Gal Itach",
+      "category": "Games",
+      "genres": [
+        "Games",
+        "Word",
+        "Puzzle",
+        "Entertainment"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/0d/dd/a50ddd9b-2e2f-bc77-859f-7aacd08e29aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": true,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 35.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/kanjiwend-learn-japanese/id6782980415?uo=4",
+      "discovered_at": "2026-12-05T02:30:25.298393184Z"
+    }
+  ]
 }
