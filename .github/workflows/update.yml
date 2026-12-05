@@ -1,0 +1,46 @@
+name: Update Free Apps Radar
+
+on:
+  schedule:
+    # 每小时触发一次；是否真正抓取由 fetch.py 按 config.json 的
+    # refresh_interval_hours + apps.json 的 updated_at 判断，未到期自动跳过。
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest data
+        env:
+          # 邮件推送（可选）：在仓库 Secrets 里配置后生效
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          # Webhook 推送（可选）：配置后优先于 config.json 里的 webhook_url
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: python3 scripts/fetch.py
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/apps.json docs/data/latest_new.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "chore: update free apps data ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+          fi
