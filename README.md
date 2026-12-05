@@ -4,7 +4,7 @@
 逐个用苹果官方接口向**国区 / 美区**验价，只展示当前确实 0 元的，恢复原价的自动移出。
 
 - 📱 纯静态页面（GitHub Pages 直接托管 `docs/` 目录），手机端优先
-- 🔄 GitHub Actions 每小时触发，按你设定的间隔自动抓取并提交新数据
+- 🔄 GitHub Actions 每天 00/06/12/18 点（北京时间）触发，自动抓取并提交新数据
 - 🔔 新增限免可推送到**邮箱**、**微信 ClawBot**、**通用 Webhook** 三种渠道
 - ⚙️ 带设置页：刷新频率、默认地区、推送方式都可自定义
 
@@ -29,7 +29,7 @@
 2. **启用 GitHub Pages**：仓库 Settings → Pages → Build and deployment → Source 选 `Deploy from a branch`，分支选 `main`、目录选 **`/docs`**，保存。稍后你的页面地址就是 `https://<你的用户名>.github.io/<仓库名>/`。
 3. **给 Actions 写权限**：仓库 Settings → Actions → General → Workflow permissions 选 **Read and write permissions**（定时任务需要把新数据 commit 回仓库）。
 4. **改 `config.json`**（见下节），把刷新频率、地区、推送开关改成你想要的，提交。
-5. Actions 页签里手动跑一次 `Update Free Apps Radar` 验证，之后它会每小时自动触发、按间隔更新。
+5. Actions 页签里手动跑一次 `Update Free Apps Radar` 验证，之后它会按设定的节奏自动触发更新。
 
 ## 配置说明（config.json）
 
@@ -51,7 +51,7 @@
 
 | 字段 | 说明 |
 | --- | --- |
-| `refresh_interval_hours` | 数据刷新间隔（小时）。Actions 每小时醒一次，未到期自动跳过 |
+| `refresh_interval_hours` | 数据刷新间隔（小时）。Actions 在整点档位醒来，未到期自动跳过 |
 | `regions` | 验价地区，`cn` 国区、`us` 美区，可只留一个 |
 | `window_hours` | 回溯多少小时内的降价动态 |
 | `push.email_enabled` / `push.email` | 邮箱推送开关与收件地址（还需配 SMTP Secrets，见下） |
@@ -157,7 +157,7 @@ cd docs && python3 -m http.server 8000   # 本地预览页面 http://localhost:8
 │   └── data/
 │       ├── apps.json            # 最新快照（Actions 自动更新）
 │       └── latest_new.json      # 最近一次的新增条目
-└── .github/workflows/update.yml # 每小时触发的定时任务
+└── .github/workflows/update.yml # 每天 4 次的定时任务
 ```
 
 ## 说明

@@ -2,9 +2,10 @@ name: Update Free Apps Radar
 
 on:
   schedule:
-    # 每小时触发一次；是否真正抓取由 fetch.py 按 config.json 的
-    # refresh_interval_hours + apps.json 的 updated_at 判断，未到期自动跳过。
-    - cron: "0 * * * *"
+    # 每天 4 次：UTC 16/22/04/10 点 = 北京时间 00/06/12/18 点。
+    # 是否真正抓取仍由 fetch.py 按 config.json 的 refresh_interval_hours
+    # + apps.json 的 updated_at 判断，未到期自动跳过。
+    - cron: "0 16,22,4,10 * * *"
   workflow_dispatch:
 
 permissions:

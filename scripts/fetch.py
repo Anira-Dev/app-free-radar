@@ -398,11 +398,12 @@ def main():
     prev = load_json(APPS_JSON)
     first_run = prev is None
 
-    # 未到期判断（Actions 每小时触发，靠这里实现 config 的刷新间隔）
+    # 未到期判断（结合 Actions 的定时触发，实现 config 的刷新间隔；
+    # 留 10 分钟容差，吸收调度抖动，避免整点档位因几分钟延迟被误跳过）
     if not force and not first_run:
         interval = float(config.get("refresh_interval_hours", 6))
         prev_dt = parse_ts(prev.get("updated_at"))
-        if prev_dt and now_utc() - prev_dt < timedelta(hours=interval):
+        if prev_dt and now_utc() - prev_dt < timedelta(hours=interval) - timedelta(minutes=10):
             print("距上次更新未满 %.1f 小时，跳过本次抓取。" % interval)
             return 0
 
