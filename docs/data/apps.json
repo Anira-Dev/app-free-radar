@@ -1,17 +1,398 @@
 {
-  "updated_at": "2026-12-06T10:54:31Z",
+  "updated_at": "2026-12-06T16:54:30Z",
   "stats": {
-    "app_free": 89,
+    "app_free": 83,
     "iap_free": 0,
-    "saved_usd": 4084.11,
-    "saved_cny": 29405.59
+    "saved_usd": 2709.17,
+    "saved_cny": 15669.0
   },
   "changes": {
-    "new_app_free": 33,
+    "new_app_free": 16,
     "new_iap_free": 0,
     "ended": 0
   },
   "items": [
+    {
+      "itunes_id": 1487015703,
+      "title": "Cute Kitty Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/c2/fb/2dc2fb23-ff3a-d81c-84dd-295bf15a50da/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 4.3,
+      "rating_count": 3,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/cute-kitty-emojis/id1487015703?uo=4",
+      "discovered_at": "2026-12-06T16:52:51.620482Z"
+    },
+    {
+      "itunes_id": 449511251,
+      "title": "BigPing!",
+      "developer": "madnis",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/0b/52/5c0b527c-c881-51ec-6bbb-d674a5cac40d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/bigping/id449511251?uo=4",
+      "discovered_at": "2026-12-06T16:52:44.843782505Z"
+    },
+    {
+      "itunes_id": 6469526086,
+      "title": "US Volleyball Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/48/28/d74828cb-5ec5-39a2-9fb9-a8993f97b81c/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/us-volleyball-emojis/id6469526086?uo=4",
+      "discovered_at": "2026-12-06T16:02:42.769746Z"
+    },
+    {
+      "itunes_id": 6829412957,
+      "title": "Tacet: A Musical Puzzle",
+      "developer": "Synthetica Lab",
+      "category": "Games",
+      "genres": [
+        "Games",
+        "Music",
+        "Puzzle",
+        "Music"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/a1/64/47a164fa-a7c5-d2ef-58af-1b764e9d77c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": true,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/tacet-a-musical-puzzle/id6829412957?uo=4",
+      "discovered_at": "2026-12-06T15:59:46.513291716Z"
+    },
+    {
+      "itunes_id": 6470040658,
+      "title": "Race Car Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/07/bc/a607bc75-45b0-10e0-2ec5-d6fe17e69e17/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/race-car-emojis/id6470040658?uo=4",
+      "discovered_at": "2026-12-06T15:14:28.618410Z"
+    },
+    {
+      "itunes_id": 1532506798,
+      "title": "Halloween Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/04/a5/f604a550-4341-eceb-39ae-edd3442faa79/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/halloween-emojis/id1532506798?uo=4",
+      "discovered_at": "2026-12-06T15:01:11.711667Z"
+    },
+    {
+      "itunes_id": 1573121817,
+      "title": "Greatest Common Factor",
+      "developer": "H Valeur",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Education"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/1a/95/ac1a9561-8749-4a3b-0754-2cce462548c9/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/greatest-common-factor/id1573121817?uo=4",
+      "discovered_at": "2026-12-06T14:55:55.883069407Z"
+    },
+    {
+      "itunes_id": 6831158658,
+      "title": "Stockkarte",
+      "developer": "安清 邵",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/b4/a7/f3b4a7f3-a91e-14eb-06ad-ce8dcd4ae517/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/stockkarte/id6831158658?uo=4",
+      "discovered_at": "2026-12-06T14:55:27.599363061Z"
+    },
+    {
+      "itunes_id": 6469525343,
+      "title": "US Soccer Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/a5/ff/e0a5ff67-8aa0-9be0-48ab-01f4910126a1/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/us-soccer-emojis/id6469525343?uo=4",
+      "discovered_at": "2026-12-06T14:49:40.154550Z"
+    },
+    {
+      "itunes_id": 6468421272,
+      "title": "Mouse Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/52/68/cc526837-f60c-04ab-5bca-8daf01e75c14/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/mouse-emojis/id6468421272?uo=4",
+      "discovered_at": "2026-12-06T14:45:26.800432Z"
+    },
+    {
+      "itunes_id": 384302611,
+      "title": "Plumbing+ Field Calculators",
+      "developer": "Verosocial Studio",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/16/f2/3516f226-d79d-bcfe-f2bb-bbc531c3a8c4/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/plumbing-field-calculators/id384302611?uo=4",
+      "discovered_at": "2026-12-06T14:09:12.491629Z"
+    },
+    {
+      "itunes_id": 840781631,
+      "title": "PalmWeb",
+      "developer": "田 陈",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Developer Tools"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0d/83/60/0d8360d8-cdfd-8b49-6345-3e19a5585e4d/AppIcon-0-1x_U007epad-0-85-220-0.jpeg/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E6%8E%8C%E4%B8%AD%E7%AB%99/id840781631?uo=4",
+      "discovered_at": "2026-12-06T13:25:41.139605Z"
+    },
+    {
+      "itunes_id": 865927652,
+      "title": "PDF to Keynote Converter",
+      "developer": "路 张",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/23/db/0f23db09-545c-331f-6ca7-708856877771/AppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/pdf-%E8%BD%AC-keynote/id865927652?mt=12&uo=4",
+      "discovered_at": "2026-12-06T11:24:57.299449043Z"
+    },
+    {
+      "itunes_id": 1028316404,
+      "title": "瑜伽健身：瘦腹提臀瘦腿丰胸  提升女人的气质和魅力",
+      "developer": "敬超 薛",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Reference"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/71/02/0a71020f-3a83-ad8b-2994-4596db12a50c/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 4,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/%E7%91%9C%E4%BC%BD%E5%81%A5%E8%BA%AB-%E7%98%A6%E8%85%B9%E6%8F%90%E8%87%80%E7%98%A6%E8%85%BF%E4%B8%B0%E8%83%B8-%E6%8F%90%E5%8D%87%E5%A5%B3%E4%BA%BA%E7%9A%84%E6%B0%94%E8%B4%A8%E5%92%8C%E9%AD%85%E5%8A%9B/id1028316404?uo=4",
+      "discovered_at": "2026-12-06T11:13:02.649448341Z"
+    },
+    {
+      "itunes_id": 1147025456,
+      "title": "腿部塑形：私人教练通过瘦腿锻炼，帮您健康瘦身完美曲线",
+      "developer": "敬超 薛",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Reference"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/b3/a2/c6b3a2cb-b7a5-d439-9112-28f240b08af3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/%E8%85%BF%E9%83%A8%E5%A1%91%E5%BD%A2-%E7%A7%81%E4%BA%BA%E6%95%99%E7%BB%83%E9%80%9A%E8%BF%87%E7%98%A6%E8%85%BF%E9%94%BB%E7%82%BC-%E5%B8%AE%E6%82%A8%E5%81%A5%E5%BA%B7%E7%98%A6%E8%BA%AB%E5%AE%8C%E7%BE%8E%E6%9B%B2%E7%BA%BF/id1147025456?uo=4",
+      "discovered_at": "2026-12-06T11:08:45.525643354Z"
+    },
+    {
+      "itunes_id": 981353942,
+      "title": "瘦身男女  私人美女教练教您健身操 燃烧脂肪减肥",
+      "developer": "敬超 薛",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Reference"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/69/0f/21/690f2194-b8da-34e1-d1a4-ee1433ca62a4/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E7%98%A6%E8%BA%AB%E7%94%B7%E5%A5%B3-%E7%A7%81%E4%BA%BA%E7%BE%8E%E5%A5%B3%E6%95%99%E7%BB%83%E6%95%99%E6%82%A8%E5%81%A5%E8%BA%AB%E6%93%8D-%E7%87%83%E7%83%A7%E8%84%82%E8%82%AA%E5%87%8F%E8%82%A5/id981353942?uo=4",
+      "discovered_at": "2026-12-06T11:04:35.302366871Z"
+    },
     {
       "itunes_id": 6452399901,
       "title": "Latch",
@@ -71,14 +452,13 @@
       "rating_count": 1,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%AD%94%E6%A1%88-%E7%A5%9E%E5%A5%87%E7%9A%84%E7%AD%94%E6%A1%88app/id1209929785?uo=4",
+      "old_price_cny": 8.0,
+      "store_url": "https://apps.apple.com/us/app/answer-the-magic-app-of-answers/id1209929785?uo=4",
       "discovered_at": "2026-12-06T10:15:04.942950258Z"
     },
     {
@@ -600,29 +980,6 @@
       "discovered_at": "2026-12-06T06:42:25.222787305Z"
     },
     {
-      "itunes_id": 6449989606,
-      "title": "Enya",
-      "developer": "建科 朱",
-      "category": "Photo & Video",
-      "genres": [
-        "Photo & Video",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/59/0a/37590a84-9992-1aa1-a927-c6c9b8e29a16/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 74.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/enya/id6449989606?uo=4",
-      "discovered_at": "2026-12-06T06:40:23.337561Z"
-    },
-    {
       "itunes_id": 1611962947,
       "title": "Atom Model",
       "developer": "Luis Biehl",
@@ -683,14 +1040,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/rumi/id1616376322?uo=4",
+      "old_price_cny": 8.0,
+      "store_url": "https://apps.apple.com/us/app/rumi/id1616376322?uo=4",
       "discovered_at": "2026-12-06T06:14:07.305028675Z"
     },
     {
@@ -1140,14 +1496,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/percentage-berekenen/id1623242895?uo=4",
+      "old_price_cny": 8.0,
+      "store_url": "https://apps.apple.com/us/app/percentage-berekenen/id1623242895?uo=4",
       "discovered_at": "2026-12-06T01:33:36.004378659Z"
     },
     {
@@ -1360,14 +1715,13 @@
       "rating_count": 434,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 48.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/pxl-mosaic-art/id1191180935?uo=4",
+      "old_price_cny": 28.0,
+      "store_url": "https://apps.apple.com/us/app/pxl-mosaic-art/id1191180935?uo=4",
       "discovered_at": "2026-12-05T19:28:39.013614987Z"
     },
     {
@@ -1407,14 +1761,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/dvd-creator-pro-video-to-dvd/id898186395?mt=12&uo=4",
+      "old_price_cny": 148.0,
+      "store_url": "https://apps.apple.com/us/app/dvd-creator-pro-video-to-dvd/id898186395?mt=12&uo=4",
       "discovered_at": "2026-12-05T19:19:48.089777Z"
     },
     {
@@ -1430,14 +1783,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 151.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E9%87%8D%E5%A4%8D%E6%96%87%E4%BB%B6%E6%B8%85%E7%90%86%E5%B7%A5%E5%85%B7/id6758203289?mt=12&uo=4",
+      "old_price_cny": 98.0,
+      "store_url": "https://apps.apple.com/us/app/duplicate-file-cleaner/id6758203289?mt=12&uo=4",
       "discovered_at": "2026-12-05T19:18:35.384488222Z"
     },
     {
@@ -1478,14 +1830,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/mp3-converter-pro-mp4-to-mp3/id866950294?mt=12&uo=4",
+      "old_price_cny": 148.0,
+      "store_url": "https://apps.apple.com/us/app/mp3-converter-pro-mp4-to-mp3/id866950294?mt=12&uo=4",
       "discovered_at": "2026-12-05T19:14:30.477558Z"
     },
     {
@@ -1504,14 +1855,13 @@
       "rating_count": 21,
       "game": true,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 22.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/galaxia-%E9%93%B6%E6%B2%B3%E6%88%98%E6%9C%BA/id1153954222?uo=4",
+      "store_url": "https://apps.apple.com/us/app/galaxia-arcade-game/id1153954222?uo=4",
       "discovered_at": "2026-12-05T18:49:47.297302481Z"
     },
     {
@@ -1528,14 +1878,13 @@
       "rating_count": 0,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 12.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%8C%85%E8%A3%85%E4%BB%B7%E6%A0%BC%E6%AF%94%E8%BE%83/id6803001339?uo=4",
+      "old_price_cny": 22.0,
+      "store_url": "https://apps.apple.com/us/app/pack-size-price-compare/id6803001339?uo=4",
       "discovered_at": "2026-12-05T17:21:53.287659360Z"
     },
     {
@@ -1619,8 +1968,8 @@
         "Graphics & Design"
       ],
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/27/96/91/27969154-96f0-1107-19c6-90e9dde8346b/AppIcon-0-1x_U007epad-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
+      "rating": 3.0,
+      "rating_count": 2,
       "game": false,
       "regions": [
         "cn",
@@ -1632,503 +1981,6 @@
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/xyzphoto-%E7%8E%B2%E7%8F%91%E5%9B%BE%E7%89%87/id1519408450?uo=4",
       "discovered_at": "2026-12-05T16:20:01.992065779Z"
-    },
-    {
-      "itunes_id": 1244747556,
-      "title": "MD5 Master",
-      "developer": "Pavel Kosykh",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/e7/eb/72e7eba4-856e-a1a0-602d-27c3539ef81b/AppIcon-0-0-85-220-0-6-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/md5-master/id1244747556?mt=12&uo=4",
-      "discovered_at": "2026-12-05T16:16:47.617221653Z"
-    },
-    {
-      "itunes_id": 1447060923,
-      "title": "Chinese Flashcards HSK 2",
-      "developer": "Handtechnics",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/05/55/d30555b3-4715-42a7-b6cd-0021b477b5cc/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/chinese-flashcards-hsk-2/id1447060923?uo=4",
-      "discovered_at": "2026-12-05T15:47:40.407808099Z"
-    },
-    {
-      "itunes_id": 1447060830,
-      "title": "Chinese Flashcards HSK 4",
-      "developer": "Handtechnics",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/b4/11/5eb411e7-ab81-8ba3-4ce7-917f56210149/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/chinese-flashcards-hsk-4/id1447060830?uo=4",
-      "discovered_at": "2026-12-05T15:47:40.393242Z"
-    },
-    {
-      "itunes_id": 1447060579,
-      "title": "Chinese Flashcards HSK 3",
-      "developer": "Handtechnics",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fd/71/1bfd71a9-5716-8bd0-ea97-7611e8853d32/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 3,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/chinese-flashcards-hsk-3/id1447060579?uo=4",
-      "discovered_at": "2026-12-05T15:47:40.381924Z"
-    },
-    {
-      "itunes_id": 366954541,
-      "title": "VoiceOfTruth",
-      "developer": "Voice Of Truth Tabernacle",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Reference"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/9f/b2/6e9fb2f8-e80a-6cfc-c907-c1a65f45a733/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 8,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 136.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/voiceoftruth/id366954541?uo=4",
-      "discovered_at": "2026-12-05T14:46:28.970434Z"
-    },
-    {
-      "itunes_id": 1538093529,
-      "title": "音乐治疗师：音乐调理身体和调节情绪",
-      "developer": "敬超 薛",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Travel"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/61/47/12614737-5eaa-f825-f20a-e98236c70074/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E9%9F%B3%E4%B9%90%E6%B2%BB%E7%96%97%E5%B8%88-%E9%9F%B3%E4%B9%90%E8%B0%83%E7%90%86%E8%BA%AB%E4%BD%93%E5%92%8C%E8%B0%83%E8%8A%82%E6%83%85%E7%BB%AA/id1538093529?uo=4",
-      "discovered_at": "2026-12-05T14:45:29.634146983Z"
-    },
-    {
-      "itunes_id": 487252162,
-      "title": "Invisible friend App",
-      "developer": "Joan Biscarri",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/de/1c/ecde1c01-7d6a-3130-2ccb-445cf757b1a2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 3.8,
-      "rating_count": 12,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/invisible-friend-app/id487252162?uo=4",
-      "discovered_at": "2026-12-05T14:45:21.489959034Z"
-    },
-    {
-      "itunes_id": 411365921,
-      "title": "Fractals",
-      "developer": "Pomegranate Apps LLC",
-      "category": "Photo & Video",
-      "genres": [
-        "Photo & Video",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/6b/04/166b044f-83a0-9948-0125-be9ea3b7b5b3/Fractals-Icon-0-0-85-220-0-6-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%88%86%E5%BD%A2-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%88%9B%E4%BD%9C/id411365921?mt=12&uo=4",
-      "discovered_at": "2026-12-05T14:39:31.099379916Z"
-    },
-    {
-      "itunes_id": 1447060895,
-      "title": "Chinese Flashcards HSK 6",
-      "developer": "Handtechnics",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/b9/8f/17b98f88-bdbf-fff9-91e0-b9fef1e88aa3/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.jpg",
-      "rating": 2.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/chinese-flashcards-hsk-6/id1447060895?uo=4",
-      "discovered_at": "2026-12-05T14:37:33.280294Z"
-    },
-    {
-      "itunes_id": 1447060893,
-      "title": "Chinese Flashcards HSK 5",
-      "developer": "Handtechnics",
-      "category": "Reference",
-      "genres": [
-        "Reference",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/bd/82/04bd82d8-cb59-cb18-dcb6-cef06d31f65f/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/chinese-flashcards-hsk-5/id1447060893?uo=4",
-      "discovered_at": "2026-12-05T14:29:22.801584Z"
-    },
-    {
-      "itunes_id": 1096518306,
-      "title": "美食菜谱:美食杰专业食谱下厨房教您做家常菜",
-      "developer": "敬超 薛",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Food & Drink"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/74/69/84746902-9f3d-5241-1954-080ee39c74e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/%E7%BE%8E%E9%A3%9F%E8%8F%9C%E8%B0%B1-%E7%BE%8E%E9%A3%9F%E6%9D%B0%E4%B8%93%E4%B8%9A%E9%A3%9F%E8%B0%B1%E4%B8%8B%E5%8E%A8%E6%88%BF%E6%95%99%E6%82%A8%E5%81%9A%E5%AE%B6%E5%B8%B8%E8%8F%9C/id1096518306?uo=4",
-      "discovered_at": "2026-12-05T14:28:25.372494383Z"
-    },
-    {
-      "itunes_id": 1611027895,
-      "title": "XYZQRBox",
-      "developer": "Dalian Xinyuzhi Software Development Co., Ltd.",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/bf/cd/15bfcd49-b6f8-1293-bac7-5be373184000/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/xyzqrbox-%E7%8E%B2%E7%8F%91%E7%A0%81%E7%9B%92/id1611027895?uo=4",
-      "discovered_at": "2026-12-05T14:13:27.268149421Z"
-    },
-    {
-      "itunes_id": 1491737981,
-      "title": "Estonian Verb Blitz",
-      "developer": "RusMate.co.uk",
-      "category": "Education",
-      "genres": [
-        "Education",
-        "Travel"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/0d/75/8f0d758c-e37b-9640-49ab-9316b98ec0b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/estonian-verb-blitz/id1491737981?uo=4",
-      "discovered_at": "2026-12-05T13:52:32.274797Z"
-    },
-    {
-      "itunes_id": 427580615,
-      "title": "Things – Toddler Flashcards",
-      "developer": "Interface Consult GmbH",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education",
-        "Family"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/23/42/292342e4-ec6f-88c3-fcd2-afdbeba9dab4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 1.8,
-      "rating_count": 5,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/things-toddler-flashcards/id427580615?uo=4",
-      "discovered_at": "2026-12-05T13:51:14.128194Z"
-    },
-    {
-      "itunes_id": 426413270,
-      "title": "Vehicles – Toddler Flashcards",
-      "developer": "Interface Consult GmbH",
-      "category": "Games",
-      "genres": [
-        "Games",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/dd/dc/38dddc29-7d86-5ee9-7b94-b0928d36689e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 3.0,
-      "rating_count": 2,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/vehicles-toddler-flashcards/id426413270?uo=4",
-      "discovered_at": "2026-12-05T13:51:11.848502Z"
-    },
-    {
-      "itunes_id": 6835498166,
-      "title": "XYZShareFile",
-      "developer": "Dalian Xinyuzhi Software Development Co., Ltd.",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Lifestyle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/79/67/e3796786-3dae-806d-f82c-4b0af169472c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 126.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/xyzshare-%E7%8E%B2%E7%8F%91%E4%BC%A0%E6%96%87%E4%BB%B6/id6835498166?uo=4",
-      "discovered_at": "2026-12-05T13:47:09.218259812Z"
-    },
-    {
-      "itunes_id": 6819098305,
-      "title": "Evthi: Private Notes & Budget",
-      "developer": "MERVE CAFEROGLU",
-      "category": "Finance",
-      "genres": [
-        "Finance",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/44/af/fc44af6f-f76a-2e16-371a-2990602b76bf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/evthi-private-notes-budget/id6819098305?uo=4",
-      "discovered_at": "2026-12-05T13:44:51.702247532Z"
-    },
-    {
-      "itunes_id": 6815024469,
-      "title": "ATMO Space",
-      "developer": "Batikan Bozkurt Kursat",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Music"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/c0/03/56c003fc-badc-35b6-cba2-eadc2ab692f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/atmo-space/id6815024469?uo=4",
-      "discovered_at": "2026-12-05T13:42:50.162771328Z"
-    },
-    {
-      "itunes_id": 6774714382,
-      "title": "ECG Reports",
-      "developer": "Christos Kesidis",
-      "category": "Medical",
-      "genres": [
-        "Medical",
-        "Health & Fitness"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/2c/ce/352ccea4-a66b-4e22-13ba-ffa51bf44064/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 3.0,
-      "rating_count": 4,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/ecg-reports/id6774714382?uo=4",
-      "discovered_at": "2026-12-05T13:42:22.097109450Z"
-    },
-    {
-      "itunes_id": 1187112070,
-      "title": "Spending Tracker Log-My Money",
-      "developer": "永文 胡",
-      "category": "Finance",
-      "genres": [
-        "Finance",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/3c/84/733c8444-f3bf-1961-f714-ba249e2b8665/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/spending-tracker-log-my-money/id1187112070?uo=4",
-      "discovered_at": "2026-12-05T13:42:02.562474Z"
-    },
-    {
-      "itunes_id": 6818370032,
-      "title": "Rindraw: Draw, Sketch & Paint",
-      "developer": "Sawir Studio LLC",
-      "category": "Graphics & Design",
-      "genres": [
-        "Graphics & Design"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/e1/dd/fee1dd75-4009-25e2-ad01-29ab55f57318/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 141.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/rindraw-%E7%BB%98%E7%94%BB-%E7%94%BB%E7%94%BB%E4%B8%8E%E6%8F%92%E7%94%BB/id6818370032?uo=4",
-      "discovered_at": "2026-12-05T13:40:35.357151162Z"
     }
   ]
 }
