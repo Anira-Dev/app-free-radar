@@ -1,17 +1,276 @@
 {
-  "updated_at": "2026-12-06T22:54:32Z",
+  "updated_at": "2026-12-07T01:15:13Z",
   "stats": {
-    "app_free": 103,
+    "app_free": 107,
     "iap_free": 0,
-    "saved_usd": 1862.97,
-    "saved_cny": 13196.93
+    "saved_usd": 2136.93,
+    "saved_cny": 15105.51
   },
   "changes": {
-    "new_app_free": 87,
+    "new_app_free": 11,
     "new_iap_free": 0,
     "ended": 0
   },
   "items": [
+    {
+      "itunes_id": 6612009856,
+      "title": "Video Reverser.",
+      "developer": "Le Giang Nam",
+      "category": "Graphics & Design",
+      "genres": [
+        "Graphics & Design",
+        "Photo & Video"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/4a/a0/134aa03f-03a9-5ddc-d218-6fdc6a9f7513/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.jpg",
+      "rating": 4.8,
+      "rating_count": 56,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 48.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/video-reverser/id6612009856?uo=4",
+      "discovered_at": "2026-12-07T01:11:54.885027592Z"
+    },
+    {
+      "itunes_id": 6832294724,
+      "title": "ArtTent",
+      "developer": "MABE STUDIO",
+      "category": "Lifestyle",
+      "genres": [
+        "Lifestyle"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0b/b0/e80bb0b6-929f-238f-259d-408edf5cd4c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 22.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/arttent/id6832294724?uo=4",
+      "discovered_at": "2026-12-07T00:21:16.490844Z"
+    },
+    {
+      "itunes_id": 6818644922,
+      "title": "TV Jr. – Live TV on HomeView",
+      "developer": "Ben Markowitz",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Entertainment"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/53/cd/f153cd79-5cb1-03e6-38bf-22ea3593226b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
+      "rating": 4.8,
+      "rating_count": 4,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/tv-jr-live-tv-on-homeview/id6818644922?uo=4",
+      "discovered_at": "2026-12-07T00:08:45.215580790Z"
+    },
+    {
+      "itunes_id": 6801476950,
+      "title": "MY.DEV",
+      "developer": "Bridget Baker",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Developer Tools"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/08/ad/6d08add5-8976-bf30-a541-f7bb70f28f0e/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
+      "rating": 1.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 2.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/my-dev/id6801476950?uo=4",
+      "discovered_at": "2026-12-06T23:36:12.436072Z"
+    },
+    {
+      "itunes_id": 6779093875,
+      "title": "ShowMe Screen Mirror Receiver",
+      "developer": "PIGEON LIMITED",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/06/eb/ad06ebdd-ac2a-02e7-7b78-26759fa1a7b3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 8,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 124.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/showme-screen-mirror-receiver/id6779093875?uo=4",
+      "discovered_at": "2026-12-06T23:17:47.199218Z"
+    },
+    {
+      "itunes_id": 6772031296,
+      "title": "Long Island Car Shows",
+      "developer": "Bryan Carroll",
+      "category": "Entertainment",
+      "genres": [
+        "Entertainment"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/ad/22/1bad22aa-63c1-1b16-4010-7c34a588a9f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": 8.0,
+      "store_url": "https://apps.apple.com/us/app/long-island-car-shows/id6772031296?uo=4",
+      "discovered_at": "2026-12-06T23:15:45.782038Z"
+    },
+    {
+      "itunes_id": 6771311630,
+      "title": "Stock Pricing Assistant",
+      "developer": "乐祥 胡",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/27/60/d82760a2-cb72-05da-edcc-a50b8e3b0f2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E8%82%A1%E7%A5%A8%E5%AE%9A%E4%BB%B7%E5%8A%A9%E6%89%8B/id6771311630?uo=4",
+      "discovered_at": "2026-12-06T23:15:33.604400Z"
+    },
+    {
+      "itunes_id": 6768219693,
+      "title": "Stockout Zero",
+      "developer": "Makoto Fukuoka",
+      "category": "Casual",
+      "genres": [
+        "Casual",
+        "Simulation",
+        "Games"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/57/2f/06572fb8-ef80-8258-d5e2-62bfce8676ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": true,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 5.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/%E7%BC%BA%E8%B4%A7%E5%BD%92%E9%9B%B6/id6768219693?uo=4",
+      "discovered_at": "2026-12-06T23:14:21.565943Z"
+    },
+    {
+      "itunes_id": 6768023295,
+      "title": "Starlight Watch Faces",
+      "developer": "Dennis Feliciano",
+      "category": "Lifestyle",
+      "genres": [
+        "Lifestyle",
+        "Graphics & Design"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/cb/bd/1ecbbdb1-d8ac-e336-0086-8011aa381dde/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/starlight-watch-faces/id6768023295?uo=4",
+      "discovered_at": "2026-12-06T23:14:15.069014Z"
+    },
+    {
+      "itunes_id": 6758106513,
+      "title": "Height Check",
+      "developer": "Ni Yan",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Lifestyle"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/e6/28/fce62872-69be-3279-d1cb-6b834664b44a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 35.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/height-check/id6758106513?uo=4",
+      "discovered_at": "2026-12-06T23:01:21.199278Z"
+    },
+    {
+      "itunes_id": 6755433454,
+      "title": "ScreenHound: OCR & Translation",
+      "developer": "一文 陈",
+      "category": "Utilities",
+      "genres": [
+        "Utilities"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/66/d7/eb66d71f-0fb8-faf8-20f7-2f2bcbe028cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 3.7,
+      "rating_count": 3,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/screenhound-%E5%9B%BE%E7%89%87%E6%96%87%E5%AD%97%E6%8F%90%E5%8F%96-%E5%B1%8F%E5%B9%95%E7%BF%BB%E8%AF%91-%E6%96%87%E4%BB%B6%E6%89%AB%E6%8F%8F/id6755433454?uo=4",
+      "discovered_at": "2026-12-06T22:56:59.765696Z"
+    },
     {
       "itunes_id": 6471599243,
       "title": "Cat Breed Emojis",
@@ -34,7 +293,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/cat-breed-emojis/id6471599243?uo=4",
-      "discovered_at": "2026-12-06T22:52:29.671222371Z"
+      "discovered_at": "2026-12-06T22:52:29.671222Z"
     },
     {
       "itunes_id": 1495566936,
@@ -58,7 +317,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/fruit-emojis/id1495566936?uo=4",
-      "discovered_at": "2026-12-06T22:52:29.655147433Z"
+      "discovered_at": "2026-12-06T22:52:29.655147Z"
     },
     {
       "itunes_id": 1495540687,
@@ -82,7 +341,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-football-emojis/id1495540687?uo=4",
-      "discovered_at": "2026-12-06T22:52:29.638393690Z"
+      "discovered_at": "2026-12-06T22:52:29.638394Z"
     },
     {
       "itunes_id": 1488035936,
@@ -106,7 +365,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/snowflake-emojis/id1488035936?uo=4",
-      "discovered_at": "2026-12-06T22:52:23.027886025Z"
+      "discovered_at": "2026-12-06T22:52:23.027886Z"
     },
     {
       "itunes_id": 6471419527,
@@ -130,7 +389,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/money-emojis/id6471419527?uo=4",
-      "discovered_at": "2026-12-06T22:52:20.868226828Z"
+      "discovered_at": "2026-12-06T22:52:20.868227Z"
     },
     {
       "itunes_id": 6469519965,
@@ -154,7 +413,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-baseball-emojis/id6469519965?uo=4",
-      "discovered_at": "2026-12-06T22:52:20.860261939Z"
+      "discovered_at": "2026-12-06T22:52:20.860262Z"
     },
     {
       "itunes_id": 6471412731,
@@ -178,7 +437,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/bowling-emojis/id6471412731?uo=4",
-      "discovered_at": "2026-12-06T22:52:10.278126874Z"
+      "discovered_at": "2026-12-06T22:52:10.278127Z"
     },
     {
       "itunes_id": 6469529059,
@@ -202,7 +461,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/fluttery-butterfly-emojis/id6469529059?uo=4",
-      "discovered_at": "2026-12-06T22:52:10.269294620Z"
+      "discovered_at": "2026-12-06T22:52:10.269295Z"
     },
     {
       "itunes_id": 6469528697,
@@ -226,7 +485,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/wooly-doll-emojis/id6469528697?uo=4",
-      "discovered_at": "2026-12-06T22:52:10.261815455Z"
+      "discovered_at": "2026-12-06T22:52:10.261815Z"
     },
     {
       "itunes_id": 6469529046,
@@ -250,7 +509,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/bird-emojis/id6469529046?uo=4",
-      "discovered_at": "2026-12-06T22:51:14.624526031Z"
+      "discovered_at": "2026-12-06T22:51:14.624526Z"
     },
     {
       "itunes_id": 6473295989,
@@ -274,7 +533,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/marshmallow-emojis/id6473295989?uo=4",
-      "discovered_at": "2026-12-06T22:50:48.345991392Z"
+      "discovered_at": "2026-12-06T22:50:48.345991Z"
     },
     {
       "itunes_id": 1524415528,
@@ -299,7 +558,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/the-mutiny/id1524415528?uo=4",
-      "discovered_at": "2026-12-06T22:50:48.002544573Z"
+      "discovered_at": "2026-12-06T22:50:48.002545Z"
     },
     {
       "itunes_id": 6767223800,
@@ -323,7 +582,7 @@
       "old_price_usd": 35.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/my-saved-places-%E6%88%91%E7%9A%84%E5%9C%B0%E7%82%B9/id6767223800?uo=4",
-      "discovered_at": "2026-12-06T22:50:19.392576072Z"
+      "discovered_at": "2026-12-06T22:50:19.392576Z"
     },
     {
       "itunes_id": 6470055895,
@@ -347,7 +606,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-thanksgiving-emojis/id6470055895?uo=4",
-      "discovered_at": "2026-12-06T22:49:55.674976006Z"
+      "discovered_at": "2026-12-06T22:49:55.674976Z"
     },
     {
       "itunes_id": 6471300897,
@@ -371,7 +630,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/easter-emojis/id6471300897?uo=4",
-      "discovered_at": "2026-12-06T22:47:35.948416189Z"
+      "discovered_at": "2026-12-06T22:47:35.948416Z"
     },
     {
       "itunes_id": 6758863788,
@@ -395,7 +654,7 @@
       "old_price_usd": 126.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/champagne-mastering-studio/id6758863788?uo=4",
-      "discovered_at": "2026-12-06T22:41:22.077525040Z"
+      "discovered_at": "2026-12-06T22:41:22.077525Z"
     },
     {
       "itunes_id": 1260183195,
@@ -515,7 +774,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-hockey-emojis/id6469519677?uo=4",
-      "discovered_at": "2026-12-06T22:24:03.350788299Z"
+      "discovered_at": "2026-12-06T22:24:03.350788Z"
     },
     {
       "itunes_id": 6809078978,
@@ -539,7 +798,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/shortcut-toolkit/id6809078978?uo=4",
-      "discovered_at": "2026-12-06T22:22:40.410510063Z"
+      "discovered_at": "2026-12-06T22:22:40.410510Z"
     },
     {
       "itunes_id": 6569254072,
@@ -657,7 +916,7 @@
       "old_price_usd": 48.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/insectoblast-bug-smasher/id6744654758?uo=4",
-      "discovered_at": "2026-12-06T21:41:22.039861037Z"
+      "discovered_at": "2026-12-06T21:41:22.039861Z"
     },
     {
       "itunes_id": 6502793279,
@@ -704,7 +963,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/long-division-calculator/id1660790905?uo=4",
-      "discovered_at": "2026-12-06T20:38:32.678678624Z"
+      "discovered_at": "2026-12-06T20:38:32.678679Z"
     },
     {
       "itunes_id": 621824039,
@@ -752,7 +1011,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/tree-emojis/id6469543174?uo=4",
-      "discovered_at": "2026-12-06T20:12:23.008775235Z"
+      "discovered_at": "2026-12-06T20:12:23.008775Z"
     },
     {
       "itunes_id": 1493317370,
@@ -800,7 +1059,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/sheep-emojis/id6473186594?uo=4",
-      "discovered_at": "2026-12-06T20:02:45.204139323Z"
+      "discovered_at": "2026-12-06T20:02:45.204139Z"
     },
     {
       "itunes_id": 6471313150,
@@ -824,7 +1083,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/st-valentine-emojis/id6471313150?uo=4",
-      "discovered_at": "2026-12-06T20:02:14.503343432Z"
+      "discovered_at": "2026-12-06T20:02:14.503343Z"
     },
     {
       "itunes_id": 6777342797,
@@ -847,7 +1106,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/us/app/nfc-studio/id6777342797?uo=4",
-      "discovered_at": "2026-12-06T20:00:01.137905211Z"
+      "discovered_at": "2026-12-06T20:00:01.137905Z"
     },
     {
       "itunes_id": 6469375965,
@@ -871,7 +1130,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-basketball-emojis/id6469375965?uo=4",
-      "discovered_at": "2026-12-06T19:56:59.403028703Z"
+      "discovered_at": "2026-12-06T19:56:59.403029Z"
     },
     {
       "itunes_id": 6745416338,
@@ -919,7 +1178,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/space-emojis/id6470383947?uo=4",
-      "discovered_at": "2026-12-06T19:55:42.208495391Z"
+      "discovered_at": "2026-12-06T19:55:42.208495Z"
     },
     {
       "itunes_id": 6473058172,
@@ -1041,7 +1300,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/vegetable-emojis/id1503482465?uo=4",
-      "discovered_at": "2026-12-06T19:51:49.128199346Z"
+      "discovered_at": "2026-12-06T19:51:49.128199Z"
     },
     {
       "itunes_id": 1424690418,
@@ -1065,7 +1324,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/beagle-emojis/id1424690418?uo=4",
-      "discovered_at": "2026-12-06T19:51:24.791281800Z"
+      "discovered_at": "2026-12-06T19:51:24.791282Z"
     },
     {
       "itunes_id": 6475699754,
@@ -1089,7 +1348,7 @@
       "old_price_usd": 61.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/%E8%AE%B0%E4%BD%8F%E8%B4%A8%E6%95%B0/id6475699754?uo=4",
-      "discovered_at": "2026-12-06T19:51:07.514040442Z"
+      "discovered_at": "2026-12-06T19:51:07.514040Z"
     },
     {
       "itunes_id": 6478809030,
@@ -1183,7 +1442,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/synthmaster-2/id1566704584?uo=4",
-      "discovered_at": "2026-12-06T19:49:59.727235184Z"
+      "discovered_at": "2026-12-06T19:49:59.727235Z"
     },
     {
       "itunes_id": 1516138490,
@@ -1207,7 +1466,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/patriot-emojis/id1516138490?uo=4",
-      "discovered_at": "2026-12-06T19:48:50.454807274Z"
+      "discovered_at": "2026-12-06T19:48:50.454807Z"
     },
     {
       "itunes_id": 6469526980,
@@ -1231,7 +1490,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-tennis-emojis/id6469526980?uo=4",
-      "discovered_at": "2026-12-06T19:48:18.101274027Z"
+      "discovered_at": "2026-12-06T19:48:18.101274Z"
     },
     {
       "itunes_id": 6469527617,
@@ -1255,7 +1514,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/monster-fruit-emojis/id6469527617?uo=4",
-      "discovered_at": "2026-12-06T19:48:10.142634998Z"
+      "discovered_at": "2026-12-06T19:48:10.142635Z"
     },
     {
       "itunes_id": 6469528873,
@@ -1279,7 +1538,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/dinosaur-emojis/id6469528873?uo=4",
-      "discovered_at": "2026-12-06T19:48:08.616422032Z"
+      "discovered_at": "2026-12-06T19:48:08.616422Z"
     },
     {
       "itunes_id": 1488038856,
@@ -1378,7 +1637,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/cat-sudoku-arrows-water-sort/id6774329399?uo=4",
-      "discovered_at": "2026-12-06T19:39:37.356709983Z"
+      "discovered_at": "2026-12-06T19:39:37.356710Z"
     },
     {
       "itunes_id": 6784251178,
@@ -1425,7 +1684,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/et-emojis/id6470532893?uo=4",
-      "discovered_at": "2026-12-06T19:39:33.606699363Z"
+      "discovered_at": "2026-12-06T19:39:33.606699Z"
     },
     {
       "itunes_id": 6761381692,
@@ -1472,7 +1731,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-election-emojis/id6476420467?uo=4",
-      "discovered_at": "2026-12-06T19:22:34.033560444Z"
+      "discovered_at": "2026-12-06T19:22:34.033560Z"
     },
     {
       "itunes_id": 6811486841,
@@ -1543,7 +1802,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/us/app/bloopblock/id6790265768?uo=4",
-      "discovered_at": "2026-12-06T19:07:18.526577699Z"
+      "discovered_at": "2026-12-06T19:07:18.526578Z"
     },
     {
       "itunes_id": 6443886239,
@@ -1650,7 +1909,7 @@
         "Utilities",
         "Productivity"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/1b/20/271b20ff-cd35-e1c8-e498-3ee68d85bf75/app-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/10/59/dd105987-159e-ea15-a8a2-786c01932d71/app-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
       "game": false,
@@ -1663,7 +1922,7 @@
       "old_price_usd": 61.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/squiggle-gesture-app-launcher/id6833194615?uo=4",
-      "discovered_at": "2026-12-06T18:11:16.171149806Z"
+      "discovered_at": "2026-12-06T18:11:16.171150Z"
     },
     {
       "itunes_id": 6790544338,
@@ -1687,7 +1946,7 @@
       "old_price_usd": 61.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/tereniq-construction-manager/id6790544338?uo=4",
-      "discovered_at": "2026-12-06T18:02:55.172088577Z"
+      "discovered_at": "2026-12-06T18:02:55.172089Z"
     },
     {
       "itunes_id": 6469527675,
@@ -1735,7 +1994,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/avocado-emojis/id6472681499?uo=4",
-      "discovered_at": "2026-12-06T17:37:24.347551770Z"
+      "discovered_at": "2026-12-06T17:37:24.347552Z"
     },
     {
       "itunes_id": 1604685466,
@@ -1759,7 +2018,7 @@
       "old_price_usd": 35.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/sidedesk/id1604685466?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:28:15.323688559Z"
+      "discovered_at": "2026-12-06T17:28:15.323689Z"
     },
     {
       "itunes_id": 6443509158,
@@ -1783,7 +2042,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/calendar-widget/id6443509158?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:27:53.861499610Z"
+      "discovered_at": "2026-12-06T17:27:53.861500Z"
     },
     {
       "itunes_id": 6447739403,
@@ -1807,7 +2066,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/image-slide/id6447739403?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:27:07.291976512Z"
+      "discovered_at": "2026-12-06T17:27:07.291977Z"
     },
     {
       "itunes_id": 6749248828,
@@ -1831,7 +2090,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/image-kanban/id6749248828?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:25:25.474685653Z"
+      "discovered_at": "2026-12-06T17:25:25.474686Z"
     },
     {
       "itunes_id": 1601112672,
@@ -1855,7 +2114,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/simple-week/id1601112672?uo=4",
-      "discovered_at": "2026-12-06T17:24:43.172904543Z"
+      "discovered_at": "2026-12-06T17:24:43.172905Z"
     },
     {
       "itunes_id": 1532507561,
@@ -1879,7 +2138,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/day-of-the-dead-emojis/id1532507561?uo=4",
-      "discovered_at": "2026-12-06T17:19:19.181858571Z"
+      "discovered_at": "2026-12-06T17:19:19.181859Z"
     },
     {
       "itunes_id": 6469329319,
@@ -1903,7 +2162,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/halloween-kid-emojis/id6469329319?uo=4",
-      "discovered_at": "2026-12-06T17:18:30.845469944Z"
+      "discovered_at": "2026-12-06T17:18:30.845470Z"
     },
     {
       "itunes_id": 6810306925,
@@ -1927,7 +2186,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/emdoc/id6810306925?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:18:10.206209658Z"
+      "discovered_at": "2026-12-06T17:18:10.206210Z"
     },
     {
       "itunes_id": 1019486891,
@@ -1951,7 +2210,7 @@
       "old_price_usd": 22.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/my-car-%E5%8A%A0%E6%B2%B9-%E4%BF%9D%E5%85%BB-%E5%81%9C%E8%BD%A6/id1019486891?uo=4",
-      "discovered_at": "2026-12-06T17:16:18.916175842Z"
+      "discovered_at": "2026-12-06T17:16:18.916176Z"
     },
     {
       "itunes_id": 6778568295,
@@ -1977,7 +2236,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/soccer-rivals-online-pvp/id6778568295?uo=4",
-      "discovered_at": "2026-12-06T17:15:51.788746226Z"
+      "discovered_at": "2026-12-06T17:15:51.788746Z"
     },
     {
       "itunes_id": 6471595833,
@@ -2049,7 +2308,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/saint-emojis/id6471045489?uo=4",
-      "discovered_at": "2026-12-06T16:59:12.945129352Z"
+      "discovered_at": "2026-12-06T16:59:12.945129Z"
     },
     {
       "itunes_id": 1109352269,
@@ -2073,7 +2332,7 @@
       "old_price_usd": 22.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/photos-in-maps/id1109352269?uo=4",
-      "discovered_at": "2026-12-06T16:57:20.504185957Z"
+      "discovered_at": "2026-12-06T16:57:20.504186Z"
     },
     {
       "itunes_id": 6470303412,
@@ -2097,7 +2356,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/3-kings-day-emojis/id6470303412?uo=4",
-      "discovered_at": "2026-12-06T16:55:55.710587312Z"
+      "discovered_at": "2026-12-06T16:55:55.710587Z"
     },
     {
       "itunes_id": 1487015703,
@@ -2194,7 +2453,7 @@
       "old_price_usd": 61.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/us/app/tacet-a-musical-puzzle/id6829412957?uo=4",
-      "discovered_at": "2026-12-06T15:59:46.513291716Z"
+      "discovered_at": "2026-12-06T15:59:46.513292Z"
     },
     {
       "itunes_id": 6470040658,
@@ -2266,7 +2525,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/greatest-common-factor/id1573121817?uo=4",
-      "discovered_at": "2026-12-06T14:55:55.883069407Z"
+      "discovered_at": "2026-12-06T14:55:55.883069Z"
     },
     {
       "itunes_id": 6831158658,
@@ -2289,7 +2548,7 @@
       "old_price_usd": 9.99,
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/us/app/stockkarte/id6831158658?uo=4",
-      "discovered_at": "2026-12-06T14:55:27.599363061Z"
+      "discovered_at": "2026-12-06T14:55:27.599363Z"
     },
     {
       "itunes_id": 6469525343,
@@ -2314,171 +2573,6 @@
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/us-soccer-emojis/id6469525343?uo=4",
       "discovered_at": "2026-12-06T14:49:40.154550Z"
-    },
-    {
-      "itunes_id": 6468421272,
-      "title": "Mouse Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/52/68/cc526837-f60c-04ab-5bca-8daf01e75c14/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/mouse-emojis/id6468421272?uo=4",
-      "discovered_at": "2026-12-06T14:45:26.800432Z"
-    },
-    {
-      "itunes_id": 384302611,
-      "title": "Plumbing+ Field Calculators",
-      "developer": "Verosocial Studio",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/16/f2/3516f226-d79d-bcfe-f2bb-bbc531c3a8c4/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/plumbing-field-calculators/id384302611?uo=4",
-      "discovered_at": "2026-12-06T14:09:12.491629Z"
-    },
-    {
-      "itunes_id": 840781631,
-      "title": "PalmWeb",
-      "developer": "田 陈",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0d/83/60/0d8360d8-cdfd-8b49-6345-3e19a5585e4d/AppIcon-0-1x_U007epad-0-85-220-0.jpeg/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E6%8E%8C%E4%B8%AD%E7%AB%99/id840781631?uo=4",
-      "discovered_at": "2026-12-06T13:25:41.139605Z"
-    },
-    {
-      "itunes_id": 865927652,
-      "title": "PDF to Keynote Converter",
-      "developer": "路 张",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/23/db/0f23db09-545c-331f-6ca7-708856877771/AppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/pdf-%E8%BD%AC-keynote/id865927652?mt=12&uo=4",
-      "discovered_at": "2026-12-06T11:24:57.299449043Z"
-    },
-    {
-      "itunes_id": 1028316404,
-      "title": "瑜伽健身：瘦腹提臀瘦腿丰胸  提升女人的气质和魅力",
-      "developer": "敬超 薛",
-      "category": "Health & Fitness",
-      "genres": [
-        "Health & Fitness",
-        "Reference"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/71/02/0a71020f-3a83-ad8b-2994-4596db12a50c/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 4,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/%E7%91%9C%E4%BC%BD%E5%81%A5%E8%BA%AB-%E7%98%A6%E8%85%B9%E6%8F%90%E8%87%80%E7%98%A6%E8%85%BF%E4%B8%B0%E8%83%B8-%E6%8F%90%E5%8D%87%E5%A5%B3%E4%BA%BA%E7%9A%84%E6%B0%94%E8%B4%A8%E5%92%8C%E9%AD%85%E5%8A%9B/id1028316404?uo=4",
-      "discovered_at": "2026-12-06T11:13:02.649448Z"
-    },
-    {
-      "itunes_id": 1147025456,
-      "title": "腿部塑形：私人教练通过瘦腿锻炼，帮您健康瘦身完美曲线",
-      "developer": "敬超 薛",
-      "category": "Health & Fitness",
-      "genres": [
-        "Health & Fitness",
-        "Reference"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/b3/a2/c6b3a2cb-b7a5-d439-9112-28f240b08af3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/%E8%85%BF%E9%83%A8%E5%A1%91%E5%BD%A2-%E7%A7%81%E4%BA%BA%E6%95%99%E7%BB%83%E9%80%9A%E8%BF%87%E7%98%A6%E8%85%BF%E9%94%BB%E7%82%BC-%E5%B8%AE%E6%82%A8%E5%81%A5%E5%BA%B7%E7%98%A6%E8%BA%AB%E5%AE%8C%E7%BE%8E%E6%9B%B2%E7%BA%BF/id1147025456?uo=4",
-      "discovered_at": "2026-12-06T11:08:45.525643Z"
-    },
-    {
-      "itunes_id": 981353942,
-      "title": "瘦身男女  私人美女教练教您健身操 燃烧脂肪减肥",
-      "developer": "敬超 薛",
-      "category": "Health & Fitness",
-      "genres": [
-        "Health & Fitness",
-        "Reference"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/69/0f/21/690f2194-b8da-34e1-d1a4-ee1433ca62a4/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%98%A6%E8%BA%AB%E7%94%B7%E5%A5%B3-%E7%A7%81%E4%BA%BA%E7%BE%8E%E5%A5%B3%E6%95%99%E7%BB%83%E6%95%99%E6%82%A8%E5%81%A5%E8%BA%AB%E6%93%8D-%E7%87%83%E7%83%A7%E8%84%82%E8%82%AA%E5%87%8F%E8%82%A5/id981353942?uo=4",
-      "discovered_at": "2026-12-06T11:04:35.302367Z"
     }
   ]
 }
