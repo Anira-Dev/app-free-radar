@@ -1,12 +1,16 @@
 name: Update Free Apps Radar
 
 on:
-  schedule:
-    # 每天 4 次：UTC 16/22/04/10 点 = 北京时间 00/06/12/18 点。
-    # 是否真正抓取仍由 fetch.py 按 config.json 的 refresh_interval_hours
-    # + apps.json 的 updated_at 判断，未到期自动跳过。
-    - cron: "0 16,22,4,10 * * *"
+  # 定时触发已停用：GitHub 的 schedule 对本仓库频繁漏触发，抓取改由
+  # 部署者本机定时任务执行并提交数据；本 workflow 只保留手动触发：
+  # 默认完整抓取，或 push_only=true 时只把已提交的新增摘要推送出去
+  # （推送用的 Webhook 地址/密钥在仓库 Secrets 里，只有 Actions 能读）。
   workflow_dispatch:
+    inputs:
+      push_only:
+        description: "只推送已提交的新增摘要，不抓取"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,6 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch latest data
+        if: ${{ inputs.push_only != true }}
         env:
           # 邮件推送（可选）：在仓库 Secrets 里配置后生效
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -35,6 +40,17 @@ jobs:
           # Webhook 加签密钥（可选）：飞书 / 钉钉机器人启用加签时配置
           WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
         run: python3 scripts/fetch.py
+
+      - name: Push pending notifications only
+        if: ${{ inputs.push_only == true }}
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+        run: python3 scripts/fetch.py --push-only
 
       - name: Commit & push if changed
         run: |

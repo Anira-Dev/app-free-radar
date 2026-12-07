@@ -10,10 +10,11 @@
    并在 stdout 打印本次新增条目的文本摘要（供微信 / 邮件 / Webhook 推送取用）。
 
 仅使用 Python 标准库。用法：
-    python3 scripts/fetch.py [--force]
+    python3 scripts/fetch.py [--force] [--push-only]
 
 不带 --force 时会读取 config.json 的 refresh_interval_hours，
 结合 apps.json 的 updated_at 判断是否到期，未到期直接退出（退出码 0）。
+--push-only 只推送不抓取：把已提交的 latest_new.json 里的新增摘要发出去。
 """
 
 import base64
@@ -389,7 +390,34 @@ def send_email(config, summary_text):
 
 # ---------------------------------------------------------------- 主流程
 
+def push_only():
+    """只推送、不抓取：读已提交的 latest_new.json，把新增摘要按 config
+    的推送渠道（Webhook / 邮件）发出去。供外部调度器（如部署者本机定时
+    任务）先抓取并提交数据、再触发本模式借 Actions 的 Secrets 完成推送。
+    """
+    config = load_json(CONFIG_PATH, {}) or {}
+    latest = load_json(LATEST_NEW_JSON)
+    apps = load_json(APPS_JSON)
+    if not latest or latest.get("first_run") or not latest.get("items"):
+        print("PUSH_ONLY: 没有待推送的新增，跳过。")
+        return 0
+    push_items = apply_min_rating(latest["items"], config)
+    if not push_items:
+        print("PUSH_ONLY: 新增条目被评分过滤，无待推送。")
+        return 0
+    stats = (apps or {}).get("stats", {})
+    total = len((apps or {}).get("items", []))
+    summary = build_summary(push_items, stats, False, total)
+    print(summary)
+    send_webhook(config, push_items, summary)
+    send_email(config, summary)
+    print("PUSH_ONLY: 已推送 %d 条新增。" % len(push_items))
+    return 0
+
+
 def main():
+    if "--push-only" in sys.argv:
+        return push_only()
     force = "--force" in sys.argv
     config = load_json(CONFIG_PATH, {}) or {}
     window_hours = config.get("window_hours", 48)
