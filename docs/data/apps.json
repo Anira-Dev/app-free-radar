@@ -1,17 +1,404 @@
 {
-  "updated_at": "2026-12-07T09:59:54Z",
+  "updated_at": "2026-12-07T15:59:59Z",
   "stats": {
-    "app_free": 104,
+    "app_free": 103,
     "iap_free": 0,
-    "saved_usd": 2353.96,
-    "saved_cny": 16668.13
+    "saved_usd": 2547.97,
+    "saved_cny": 17850.54
   },
   "changes": {
-    "new_app_free": 8,
+    "new_app_free": 16,
     "new_iap_free": 0,
     "ended": 0
   },
   "items": [
+    {
+      "itunes_id": 1576993829,
+      "title": "Procenträkning",
+      "developer": "H Valeur",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Finance"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/bf/49/ef/bf49efdc-7a24-32c2-2461-165fdcabe9b8/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/procentr%C3%A4kning/id1576993829?uo=4",
+      "discovered_at": "2026-12-07T15:48:47.579957305Z"
+    },
+    {
+      "itunes_id": 1570085273,
+      "title": "As a Fraction",
+      "developer": "H Valeur",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Education"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9f/54/8b/9f548b70-5221-97cd-7f78-4ce17fa69a44/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+      "rating": 3.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/as-a-fraction/id1570085273?uo=4",
+      "discovered_at": "2026-12-07T15:38:34.239080716Z"
+    },
+    {
+      "itunes_id": 6503664678,
+      "title": "Smiley Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/b3/b5/13b3b56c-283c-4b0a-b18b-4147726acc17/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/smiley-emojis/id6503664678?uo=4",
+      "discovered_at": "2026-12-07T15:32:23.048791812Z"
+    },
+    {
+      "itunes_id": 1532512048,
+      "title": "New Year Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/43/1a/61431ad7-d16c-49fc-7228-8ea97f1b21f3/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 1,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/new-year-emojis/id1532512048?uo=4",
+      "discovered_at": "2026-12-07T14:27:33.217930Z"
+    },
+    {
+      "itunes_id": 1529734757,
+      "title": "PDF Combiner: Merge & Split",
+      "developer": "实 许",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/08/fa/5b08fa27-25ac-ecfe-7027-7dc1b016e94d/PDFCombiner-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 4.8,
+      "rating_count": 8,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 22.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/pdf-%E5%90%88%E5%B9%B6%E5%99%A8-%E6%8B%BC%E6%8E%A5-%E6%8B%86%E5%88%86-%E6%8A%BD%E9%A1%B5/id1529734757?uo=4",
+      "discovered_at": "2026-12-07T14:23:12.208890Z"
+    },
+    {
+      "itunes_id": 6812360078,
+      "title": "7Player",
+      "developer": "良 陈",
+      "category": "Utilities",
+      "genres": [
+        "Utilities",
+        "Entertainment"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/49/90/0e4990cb-b310-7d66-737d-8fc5361560c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 4.8,
+      "rating_count": 4,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 226.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/7player/id6812360078?uo=4",
+      "discovered_at": "2026-12-07T13:56:46.093229184Z"
+    },
+    {
+      "itunes_id": 1508146376,
+      "title": "Jesus Christ Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/1a/b7/d31ab7f2-7491-fc90-a781-cd67f72e5f13/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 3.3,
+      "rating_count": 9,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/jesus-christ-emojis/id1508146376?uo=4",
+      "discovered_at": "2026-12-07T13:50:13.099381670Z"
+    },
+    {
+      "itunes_id": 6470310028,
+      "title": "Bear Squad Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/22/37/67223777-8d7f-b2bd-f28d-a8700a285513/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/bear-squad-emojis/id6470310028?uo=4",
+      "discovered_at": "2026-12-07T13:42:56.189375260Z"
+    },
+    {
+      "itunes_id": 1488599483,
+      "title": "Helpless Santa: Xmas Chaos",
+      "developer": "ArtGabi Sp. z o.o.",
+      "category": "Games",
+      "genres": [
+        "Games",
+        "Puzzle",
+        "Family"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/57/f2/5157f2b4-1384-c310-5787-f834a4519a45/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": true,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/helpless-santa-xmas-chaos/id1488599483?uo=4",
+      "discovered_at": "2026-12-07T13:23:05.477676Z"
+    },
+    {
+      "itunes_id": 1487852272,
+      "title": "Santa Claus Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/64/46/986446ce-9e02-d1c9-f3a8-e7f780b4a366/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 3,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/santa-claus-emojis/id1487852272?uo=4",
+      "discovered_at": "2026-12-07T13:21:40.419809605Z"
+    },
+    {
+      "itunes_id": 1485327672,
+      "title": "Froggy Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/c7/ee/d5c7ee42-2e0e-4fd5-87aa-9ba1b981a455/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/froggy-emojis/id1485327672?uo=4",
+      "discovered_at": "2026-12-07T13:18:54.860489372Z"
+    },
+    {
+      "itunes_id": 1472755143,
+      "title": "ABC Dinos Premium: Reading",
+      "developer": "Didactoons Games SL",
+      "category": "Games",
+      "genres": [
+        "Games",
+        "Education",
+        "Puzzle",
+        "Family"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/35/28/0d3528d1-3496-6d6c-8fbb-b31a60ebbe9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "rating": 4.4,
+      "rating_count": 85,
+      "game": true,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 35.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/abc-dinos-premium-reading/id1472755143?uo=4",
+      "discovered_at": "2026-12-07T12:49:17.431443225Z"
+    },
+    {
+      "itunes_id": 321345429,
+      "title": "Arithmetic",
+      "developer": "Ivan Ramiscal",
+      "category": "Card",
+      "genres": [
+        "Card",
+        "Games",
+        "Education"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/51/21/0a51215a-2ef8-c3ad-8848-0d108438cb30/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": true,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/arithmetic/id321345429?uo=4",
+      "discovered_at": "2026-12-07T11:14:24.694068952Z"
+    },
+    {
+      "itunes_id": 6818207156,
+      "title": "fitrospect",
+      "developer": "子远 何",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Lifestyle"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/f4/c4/6cf4c414-9e57-4428-3e6c-7205fe7bd7ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 35.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/fitrospect-%E8%BF%90%E5%8A%A8%E5%9B%9E%E9%A1%BE/id6818207156?uo=4",
+      "discovered_at": "2026-12-07T11:13:00.680774939Z"
+    },
+    {
+      "itunes_id": 1441912309,
+      "title": "Tichu Counter: Score & Stats",
+      "developer": "Timo Siegenthaler",
+      "category": "Card",
+      "genres": [
+        "Card",
+        "Utilities",
+        "Games"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/23/b1/bf23b1a5-378a-08c3-2e40-1ffcca814ced/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": true,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 22.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/tichu-counter-score-stats/id1441912309?uo=4",
+      "discovered_at": "2026-12-07T10:03:46.165043Z"
+    },
+    {
+      "itunes_id": 1441146116,
+      "title": "Angel Emojis",
+      "developer": "Luis Maldonado",
+      "category": "Stickers",
+      "genres": [
+        "Stickers",
+        "Social Networking"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/00/cc/9c00cc60-34cb-08d8-4a6e-3b4d2770ec73/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 2,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 9.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/angel-emojis/id1441146116?uo=4",
+      "discovered_at": "2026-12-07T10:02:17.251323184Z"
+    },
     {
       "itunes_id": 1406717706,
       "title": "MCBackup Pro - Contacts Backup",
@@ -171,14 +558,13 @@
       "rating_count": 2,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E8%89%B2/id1230497116?uo=4",
+      "old_price_cny": 15.0,
+      "store_url": "https://apps.apple.com/us/app/color-of-china/id1230497116?uo=4",
       "discovered_at": "2026-12-07T05:55:38.647382913Z"
     },
     {
@@ -278,13 +664,14 @@
     },
     {
       "itunes_id": 6832294724,
-      "title": "ArtTent",
+      "title": "ArtTent – Art Frame & Clock",
       "developer": "MABE STUDIO",
       "category": "Lifestyle",
       "genres": [
-        "Lifestyle"
+        "Lifestyle",
+        "Photo & Video"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0b/b0/e80bb0b6-929f-238f-259d-408edf5cd4c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/0a/4f/370a4fc1-f413-c837-d60d-2f200ebbe5ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
       "game": false,
@@ -296,7 +683,7 @@
       "iap_title": null,
       "old_price_usd": 22.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/arttent/id6832294724?uo=4",
+      "store_url": "https://apps.apple.com/cn/app/arttent-art-frame-clock/id6832294724?uo=4",
       "discovered_at": "2026-12-07T00:21:16.490844Z"
     },
     {
@@ -431,14 +818,13 @@
       "rating_count": 0,
       "game": true,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 5.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%BC%BA%E8%B4%A7%E5%BD%92%E9%9B%B6/id6768219693?uo=4",
+      "store_url": "https://apps.apple.com/us/app/stockout-zero/id6768219693?uo=4",
       "discovered_at": "2026-12-06T23:14:21.565943Z"
     },
     {
@@ -810,7 +1196,7 @@
         "Navigation",
         "Utilities"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/15/0d/bd150d96-0e6f-5b0c-c02a-857249119185/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/27/7f/6a277f9a-d46c-d0d6-b537-19ed77679a54/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "rating": 5.0,
       "rating_count": 3,
       "game": false,
@@ -1050,7 +1436,7 @@
         "Education",
         "Productivity"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/84/b1/8784b12f-5940-f496-e7f0-7e2668306d3f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/61/a1/6361a17e-6fc1-5c32-7b71-cd0f583f7406/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
       "game": false,
@@ -1485,14 +1871,13 @@
       "rating_count": 3,
       "game": true,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 9.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/multiple-choice-questions/id1567680809?uo=4",
+      "store_url": "https://apps.apple.com/us/app/multiple-choice-questions/id1567680809?uo=4",
       "discovered_at": "2026-12-06T19:52:45.215111Z"
     },
     {
@@ -2059,14 +2444,13 @@
       "rating_count": 1,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/exponent-calculator/id6443886239?uo=4",
+      "old_price_cny": 8.0,
+      "store_url": "https://apps.apple.com/us/app/exponent-calculator/id6443886239?uo=4",
       "discovered_at": "2026-12-06T19:01:17.247346Z"
     },
     {
@@ -2092,416 +2476,6 @@
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/fraction-calculator/id6444093591?uo=4",
       "discovered_at": "2026-12-06T18:39:31.537042Z"
-    },
-    {
-      "itunes_id": 1105725964,
-      "title": "健康饮食：食物营养、热量和卡路里，养胃补肾健康养生",
-      "developer": "敬超 薛",
-      "category": "Health & Fitness",
-      "genres": [
-        "Health & Fitness",
-        "Reference"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/14/37/dd/1437dd6b-55e3-bb20-22fa-1674bf50fb7d/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 4.9,
-      "rating_count": 9,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%81%A5%E5%BA%B7%E9%A5%AE%E9%A3%9F-%E9%A3%9F%E7%89%A9%E8%90%A5%E5%85%BB-%E7%83%AD%E9%87%8F%E5%92%8C%E5%8D%A1%E8%B7%AF%E9%87%8C-%E5%85%BB%E8%83%83%E8%A1%A5%E8%82%BE%E5%81%A5%E5%BA%B7%E5%85%BB%E7%94%9F/id1105725964?uo=4",
-      "discovered_at": "2026-12-06T18:31:53.285173Z"
-    },
-    {
-      "itunes_id": 1532509041,
-      "title": "Fast Food Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/cb/d2/f9cbd24e-d660-438f-a3e8-ba9687cf662d/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/fast-food-emojis/id1532509041?uo=4",
-      "discovered_at": "2026-12-06T18:31:12.676515Z"
-    },
-    {
-      "itunes_id": 6833194615,
-      "title": "Squiggle: Gesture App Launcher",
-      "developer": "Ajul Raj",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/10/59/dd105987-159e-ea15-a8a2-786c01932d71/app-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/squiggle-gesture-app-launcher/id6833194615?uo=4",
-      "discovered_at": "2026-12-06T18:11:16.171150Z"
-    },
-    {
-      "itunes_id": 6790544338,
-      "title": "TerenIQ: Construction Manager",
-      "developer": "Tech Box d.o.o.",
-      "category": "Productivity",
-      "genres": [
-        "Productivity",
-        "Business"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/c6/90/d4c6904b-0122-a572-9078-a1adfa6ede2e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/tereniq-construction-manager/id6790544338?uo=4",
-      "discovered_at": "2026-12-06T18:02:55.172089Z"
-    },
-    {
-      "itunes_id": 6469527675,
-      "title": "Monster Veggie Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/78/4f/65784f02-bbd6-d7b3-da66-8f51a1b0a49e/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/monster-veggie-emojis/id6469527675?uo=4",
-      "discovered_at": "2026-12-06T17:37:35.139718Z"
-    },
-    {
-      "itunes_id": 6472681499,
-      "title": "Avocado Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/0f/6a/570f6ab3-06e6-20e6-e5a1-fa685a2e0d7a/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/avocado-emojis/id6472681499?uo=4",
-      "discovered_at": "2026-12-06T17:37:24.347552Z"
-    },
-    {
-      "itunes_id": 1604685466,
-      "title": "Sidedesk",
-      "developer": "Ebey Tech LLC",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/92/42/6f924278-878b-e2b7-6f5f-3068a80799c3/AppIcon-0-85-220-5-0-0-2x-0-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/sidedesk/id1604685466?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:28:15.323689Z"
-    },
-    {
-      "itunes_id": 6443509158,
-      "title": "Calendar-Widget",
-      "developer": "Ebey Tech LLC",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/fe/05/d0fe05f6-6873-71ea-edc5-e8bffe102c52/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/calendar-widget/id6443509158?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:27:53.861500Z"
-    },
-    {
-      "itunes_id": 6447739403,
-      "title": "Image Slide",
-      "developer": "Ebey Tech LLC",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/dc/cf/1cdccf3b-3aa1-4e9a-be04-66904b8ba8aa/AppIcon-0-85-220-5-0-0-2x-0-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/image-slide/id6447739403?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:27:07.291977Z"
-    },
-    {
-      "itunes_id": 6749248828,
-      "title": "Image Kanban",
-      "developer": "Ebey Tech LLC",
-      "category": "Photo & Video",
-      "genres": [
-        "Photo & Video",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/b9/9c/b9b99c30-0701-46aa-1a8d-26372180cce8/AppIcon-0-0-85-220-0-5-0-2x-0-0-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/image-kanban/id6749248828?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:25:25.474686Z"
-    },
-    {
-      "itunes_id": 1601112672,
-      "title": "Simple Week",
-      "developer": "Ebey Tech LLC",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/76/01/58/7601584e-a281-2f67-6aaf-5cbb15425e51/AppIcon-1x_U007epad-0-85-220-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/simple-week/id1601112672?uo=4",
-      "discovered_at": "2026-12-06T17:24:43.172905Z"
-    },
-    {
-      "itunes_id": 1532507561,
-      "title": "Day of the Dead Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/09/09/c0090939-bb01-21de-4c57-056ad30e35f2/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/day-of-the-dead-emojis/id1532507561?uo=4",
-      "discovered_at": "2026-12-06T17:19:19.181859Z"
-    },
-    {
-      "itunes_id": 6469329319,
-      "title": "Halloween Kid Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/28/cb/e728cbf2-516a-aef7-a4ce-d79ce2557ecb/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/halloween-kid-emojis/id6469329319?uo=4",
-      "discovered_at": "2026-12-06T17:18:30.845470Z"
-    },
-    {
-      "itunes_id": 6810306925,
-      "title": "EmDoc",
-      "developer": "Shubham Sharma",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/a7/16/75a7169b-0be4-dece-d70c-f5ff3c71b5d3/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/emdoc/id6810306925?mt=12&uo=4",
-      "discovered_at": "2026-12-06T17:18:10.206210Z"
-    },
-    {
-      "itunes_id": 1019486891,
-      "title": "My Car: Fuel, Service, Parking",
-      "developer": "Oleg Levkutnik",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Lifestyle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/c2/28/ffc22887-ea92-ea8b-9b45-5f8782b12a69/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/my-car-%E5%8A%A0%E6%B2%B9-%E4%BF%9D%E5%85%BB-%E5%81%9C%E8%BD%A6/id1019486891?uo=4",
-      "discovered_at": "2026-12-06T17:16:18.916176Z"
-    },
-    {
-      "itunes_id": 6778568295,
-      "title": "Soccer Rivals: Online PvP",
-      "developer": "Ahmed Bajalan",
-      "category": "Sports",
-      "genres": [
-        "Sports",
-        "Action",
-        "Games",
-        "Sports"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/54/0e/78540e30-d0e4-0720-df02-6e4e8838ad32/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/soccer-rivals-online-pvp/id6778568295?uo=4",
-      "discovered_at": "2026-12-06T17:15:51.788746Z"
-    },
-    {
-      "itunes_id": 6471595833,
-      "title": "Buzz Bee Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/78/0d/09780d25-3e50-9cb7-ba75-9e15e1fb619c/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/buzz-bee-emojis/id6471595833?uo=4",
-      "discovered_at": "2026-12-06T17:10:24.759155Z"
     }
   ]
 }
