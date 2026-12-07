@@ -1,208 +1,20 @@
 {
   "first_run": false,
-  "time": "2026-12-07T01:15:13Z",
-  "count": 11,
+  "time": "2026-12-07T03:59:57Z",
+  "count": 2,
   "items": [
     {
-      "itunes_id": 6612009856,
-      "title": "Video Reverser.",
-      "developer": "Le Giang Nam",
-      "category": "Graphics & Design",
+      "itunes_id": 730291379,
+      "title": "GRE® Quant Review: Math Prep",
+      "developer": "Webrich Software Limited",
+      "category": "Education",
       "genres": [
-        "Graphics & Design",
-        "Photo & Video"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/4a/a0/134aa03f-03a9-5ddc-d218-6fdc6a9f7513/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.jpg",
-      "rating": 4.8,
-      "rating_count": 56,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 48.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/video-reverser/id6612009856?uo=4",
-      "discovered_at": "2026-12-07T01:11:54.885027592Z"
-    },
-    {
-      "itunes_id": 6832294724,
-      "title": "ArtTent",
-      "developer": "MABE STUDIO",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0b/b0/e80bb0b6-929f-238f-259d-408edf5cd4c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 22.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/arttent/id6832294724?uo=4",
-      "discovered_at": "2026-12-07T00:21:16.490844Z"
-    },
-    {
-      "itunes_id": 6818644922,
-      "title": "TV Jr. – Live TV on HomeView",
-      "developer": "Ben Markowitz",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/53/cd/f153cd79-5cb1-03e6-38bf-22ea3593226b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "rating": 4.8,
-      "rating_count": 4,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/tv-jr-live-tv-on-homeview/id6818644922?uo=4",
-      "discovered_at": "2026-12-07T00:08:45.215580790Z"
-    },
-    {
-      "itunes_id": 6801476950,
-      "title": "MY.DEV",
-      "developer": "Bridget Baker",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/08/ad/6d08add5-8976-bf30-a541-f7bb70f28f0e/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
-      "rating": 1.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 2.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/my-dev/id6801476950?uo=4",
-      "discovered_at": "2026-12-06T23:36:12.436072Z"
-    },
-    {
-      "itunes_id": 6779093875,
-      "title": "ShowMe Screen Mirror Receiver",
-      "developer": "PIGEON LIMITED",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
+        "Education",
         "Productivity"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/06/eb/ad06ebdd-ac2a-02e7-7b78-26759fa1a7b3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 8,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 124.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/showme-screen-mirror-receiver/id6779093875?uo=4",
-      "discovered_at": "2026-12-06T23:17:47.199218Z"
-    },
-    {
-      "itunes_id": 6772031296,
-      "title": "Long Island Car Shows",
-      "developer": "Bryan Carroll",
-      "category": "Entertainment",
-      "genres": [
-        "Entertainment"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/ad/22/1bad22aa-63c1-1b16-4010-7c34a588a9f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/98/9f/d3989f76-9680-a951-ee69-ce95df80b6d3/MacAppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": 8.0,
-      "store_url": "https://apps.apple.com/us/app/long-island-car-shows/id6772031296?uo=4",
-      "discovered_at": "2026-12-06T23:15:45.782038Z"
-    },
-    {
-      "itunes_id": 6771311630,
-      "title": "Stock Pricing Assistant",
-      "developer": "乐祥 胡",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/27/60/d82760a2-cb72-05da-edcc-a50b8e3b0f2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E8%82%A1%E7%A5%A8%E5%AE%9A%E4%BB%B7%E5%8A%A9%E6%89%8B/id6771311630?uo=4",
-      "discovered_at": "2026-12-06T23:15:33.604400Z"
-    },
-    {
-      "itunes_id": 6768219693,
-      "title": "Stockout Zero",
-      "developer": "Makoto Fukuoka",
-      "category": "Casual",
-      "genres": [
-        "Casual",
-        "Simulation",
-        "Games"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/57/2f/06572fb8-ef80-8258-d5e2-62bfce8676ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 5.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E7%BC%BA%E8%B4%A7%E5%BD%92%E9%9B%B6/id6768219693?uo=4",
-      "discovered_at": "2026-12-06T23:14:21.565943Z"
-    },
-    {
-      "itunes_id": 6768023295,
-      "title": "Starlight Watch Faces",
-      "developer": "Dennis Feliciano",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Graphics & Design"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/cb/bd/1ecbbdb1-d8ac-e336-0086-8011aa381dde/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
       "game": false,
       "regions": [
         "cn",
@@ -212,55 +24,31 @@
       "iap_title": null,
       "old_price_usd": 61.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/starlight-watch-faces/id6768023295?uo=4",
-      "discovered_at": "2026-12-06T23:14:15.069014Z"
+      "store_url": "https://apps.apple.com/cn/app/gre-quant-review-math-prep/id730291379?mt=12&uo=4",
+      "discovered_at": "2026-12-07T03:54:00.324965Z"
     },
     {
-      "itunes_id": 6758106513,
-      "title": "Height Check",
-      "developer": "Ni Yan",
+      "itunes_id": 457771908,
+      "title": "Talk To Me 100",
+      "developer": "Sydspeak, Inc.",
       "category": "Health & Fitness",
       "genres": [
         "Health & Fitness",
-        "Lifestyle"
+        "Education"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/e6/28/fce62872-69be-3279-d1cb-6b834664b44a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/f6/ce/daf6ce2e-ec7a-b436-2b86-10a587c016c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 3.2,
+      "rating_count": 9,
       "game": false,
       "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
-      "old_price_usd": 35.99,
+      "old_price_usd": 74.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/height-check/id6758106513?uo=4",
-      "discovered_at": "2026-12-06T23:01:21.199278Z"
-    },
-    {
-      "itunes_id": 6755433454,
-      "title": "ScreenHound: OCR & Translation",
-      "developer": "一文 陈",
-      "category": "Utilities",
-      "genres": [
-        "Utilities"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/66/d7/eb66d71f-0fb8-faf8-20f7-2f2bcbe028cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 3.7,
-      "rating_count": 3,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/screenhound-%E5%9B%BE%E7%89%87%E6%96%87%E5%AD%97%E6%8F%90%E5%8F%96-%E5%B1%8F%E5%B9%95%E7%BF%BB%E8%AF%91-%E6%96%87%E4%BB%B6%E6%89%AB%E6%8F%8F/id6755433454?uo=4",
-      "discovered_at": "2026-12-06T22:56:59.765696Z"
+      "store_url": "https://apps.apple.com/us/app/talk-to-me-100/id457771908?uo=4",
+      "discovered_at": "2026-12-07T01:23:27.587730Z"
     }
   ]
 }

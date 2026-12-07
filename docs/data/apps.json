@@ -1,17 +1,64 @@
 {
-  "updated_at": "2026-12-07T01:15:13Z",
+  "updated_at": "2026-12-07T03:59:57Z",
   "stats": {
-    "app_free": 107,
+    "app_free": 105,
     "iap_free": 0,
-    "saved_usd": 2136.93,
-    "saved_cny": 15105.51
+    "saved_usd": 2233.95,
+    "saved_cny": 15804.06
   },
   "changes": {
-    "new_app_free": 11,
+    "new_app_free": 2,
     "new_iap_free": 0,
     "ended": 0
   },
   "items": [
+    {
+      "itunes_id": 730291379,
+      "title": "GRE® Quant Review: Math Prep",
+      "developer": "Webrich Software Limited",
+      "category": "Education",
+      "genres": [
+        "Education",
+        "Productivity"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/98/9f/d3989f76-9680-a951-ee69-ce95df80b6d3/MacAppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
+      "game": false,
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 61.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/cn/app/gre-quant-review-math-prep/id730291379?mt=12&uo=4",
+      "discovered_at": "2026-12-07T03:54:00.324965Z"
+    },
+    {
+      "itunes_id": 457771908,
+      "title": "Talk To Me 100",
+      "developer": "Sydspeak, Inc.",
+      "category": "Health & Fitness",
+      "genres": [
+        "Health & Fitness",
+        "Education"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/f6/ce/daf6ce2e-ec7a-b436-2b86-10a587c016c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "rating": 3.2,
+      "rating_count": 9,
+      "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 74.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/talk-to-me-100/id457771908?uo=4",
+      "discovered_at": "2026-12-07T01:23:27.587730Z"
+    },
     {
       "itunes_id": 6612009856,
       "title": "Video Reverser.",
@@ -2478,101 +2525,6 @@
       "old_price_cny": null,
       "store_url": "https://apps.apple.com/cn/app/race-car-emojis/id6470040658?uo=4",
       "discovered_at": "2026-12-06T15:14:28.618410Z"
-    },
-    {
-      "itunes_id": 1532506798,
-      "title": "Halloween Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/04/a5/f604a550-4341-eceb-39ae-edd3442faa79/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/halloween-emojis/id1532506798?uo=4",
-      "discovered_at": "2026-12-06T15:01:11.711667Z"
-    },
-    {
-      "itunes_id": 1573121817,
-      "title": "Greatest Common Factor",
-      "developer": "H Valeur",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Education"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/1a/95/ac1a9561-8749-4a3b-0754-2cce462548c9/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/greatest-common-factor/id1573121817?uo=4",
-      "discovered_at": "2026-12-06T14:55:55.883069Z"
-    },
-    {
-      "itunes_id": 6831158658,
-      "title": "Stockkarte",
-      "developer": "安清 邵",
-      "category": "Utilities",
-      "genres": [
-        "Utilities",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/b4/a7/f3b4a7f3-a91e-14eb-06ad-ce8dcd4ae517/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/stockkarte/id6831158658?uo=4",
-      "discovered_at": "2026-12-06T14:55:27.599363Z"
-    },
-    {
-      "itunes_id": 6469525343,
-      "title": "US Soccer Emojis",
-      "developer": "Luis Maldonado",
-      "category": "Stickers",
-      "genres": [
-        "Stickers",
-        "Social Networking"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/a5/ff/e0a5ff67-8aa0-9be0-48ab-01f4910126a1/iMessage_App_Icon-1x_U007emarketing-0-0-85-181-0.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/us-soccer-emojis/id6469525343?uo=4",
-      "discovered_at": "2026-12-06T14:49:40.154550Z"
     }
   ]
 }
