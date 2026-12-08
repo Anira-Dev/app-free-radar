@@ -1,41 +1,19 @@
 {
   "first_run": false,
-  "time": "2026-12-08T09:59:55Z",
-  "count": 17,
+  "time": "2026-12-08T15:59:56Z",
+  "count": 9,
   "items": [
     {
-      "itunes_id": 1056897791,
-      "title": "Currency Strength Meter - Pro",
-      "developer": "QM4 Designs",
-      "category": "Finance",
-      "genres": [
-        "Finance"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/05/ad/a705ad84-ee24-9588-93a5-70f2490c09c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 4.0,
-      "rating_count": 2,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 176.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/currency-strength-meter-pro/id1056897791?uo=4",
-      "discovered_at": "2026-12-08T07:49:06.482543Z"
-    },
-    {
-      "itunes_id": 1031245337,
-      "title": "Four In Space 3D",
-      "developer": "Dr. Handel Consulting",
+      "itunes_id": 1547759725,
+      "title": "LearnIQ Periodic Table",
+      "developer": "Brian Theuma",
       "category": "Games",
       "genres": [
         "Games",
-        "Board"
+        "Education",
+        "Puzzle"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/93/13/d0931350-31cb-d597-c9b1-c98ffccea5b5/AppIcon-0-0-1x_U007emarketing-0-8-0-0-GLES2_U002c0-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/2c/76/d72c76ec-b8b9-6e23-40b3-e1a16b4d0c03/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
       "game": true,
@@ -46,22 +24,47 @@
       "iap_title": null,
       "old_price_usd": 22.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/four-in-space-3d/id1031245337?uo=4",
-      "discovered_at": "2026-12-08T07:40:34.519609Z"
+      "store_url": "https://apps.apple.com/us/app/learniq-periodic-table/id1547759725?uo=4",
+      "discovered_at": "2026-12-08T15:40:21.665375570Z"
     },
     {
-      "itunes_id": 1013722845,
-      "title": "Tattoo Remover AI",
-      "developer": "Carlos Chaparro",
-      "category": "Photo & Video",
+      "itunes_id": 1546216343,
+      "title": "Scoreward",
+      "developer": "希 杨",
+      "category": "Utilities",
       "genres": [
-        "Photo & Video",
-        "Entertainment"
+        "Utilities",
+        "Productivity"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/a4/9a/b7/a49ab745-441c-68f2-00b0-0e4900713af3/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/100x100bb.jpg",
-      "rating": 1.0,
-      "rating_count": 3,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/b3/33/3db33348-6830-4ff2-d3ff-1cd3ca356dfd/iScorer-Ascent-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "rating": 0,
+      "rating_count": 0,
       "game": false,
+      "regions": [
+        "us"
+      ],
+      "free_type": "app",
+      "iap_title": null,
+      "old_price_usd": 48.99,
+      "old_price_cny": null,
+      "store_url": "https://apps.apple.com/us/app/scoreward/id1546216343?uo=4",
+      "discovered_at": "2026-12-08T15:37:40.225278Z"
+    },
+    {
+      "itunes_id": 499445423,
+      "title": "Dot Collector: Tap & Drag Game",
+      "developer": "Ellie's Games, LLC",
+      "category": "Simulation",
+      "genres": [
+        "Simulation",
+        "Games",
+        "Education",
+        "Family"
+      ],
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/2e/e5/152ee5d6-3c8d-39ab-99f0-9dc1536a7b99/Dot_Collector_Icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "rating": 4.2,
+      "rating_count": 52,
+      "game": true,
       "regions": [
         "us"
       ],
@@ -69,119 +72,45 @@
       "iap_title": null,
       "old_price_usd": 9.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/tattoo-remover-ai/id1013722845?uo=4",
-      "discovered_at": "2026-12-08T07:35:08.712727Z"
+      "store_url": "https://apps.apple.com/us/app/dot-collector-tap-drag-game/id499445423?uo=4",
+      "discovered_at": "2026-12-08T15:16:35.619454811Z"
     },
     {
-      "itunes_id": 997615882,
-      "title": "Simple Furigana",
-      "developer": "telethon k.k.",
-      "category": "Utilities",
+      "itunes_id": 484775327,
+      "title": "Counting Dots: Learn & Play",
+      "developer": "Ellie's Games, LLC",
+      "category": "Simulation",
       "genres": [
-        "Utilities",
-        "Reference"
+        "Simulation",
+        "Games",
+        "Education",
+        "Family"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/59/b7/6059b724-9aa9-61d0-35bf-509788d8f787/AppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/simple-furigana/id997615882?mt=12&uo=4",
-      "discovered_at": "2026-12-08T07:30:55.556270938Z"
-    },
-    {
-      "itunes_id": 990304666,
-      "title": "Vector-Z",
-      "developer": "Juggleware, LLC",
-      "category": "Action",
-      "genres": [
-        "Action",
-        "Casual",
-        "Games"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/27/a1/e927a17c-07e0-4e9d-d81c-914026e5b12f/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/06/51/9806514c-e4da-a36f-a908-3c21a9797a7a/Counting_Dots_Icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "rating": 4.4,
+      "rating_count": 38,
       "game": true,
       "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 61.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/vector-z/id990304666?mt=12&uo=4",
-      "discovered_at": "2026-12-08T07:28:41.634497793Z"
-    },
-    {
-      "itunes_id": 962158169,
-      "title": "Consheeta",
-      "developer": "Timo Maul",
-      "category": "Photo & Video",
-      "genres": [
-        "Photo & Video",
-        "Productivity"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/3f/b6/fb3fb6a8-af7b-e163-42fa-a897dadb6d2c/AppIcon-0-0-85-220-0-0-5-0-2x.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
       "old_price_usd": 35.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/consheeta/id962158169?mt=12&uo=4",
-      "discovered_at": "2026-12-08T07:19:11.685538469Z"
+      "store_url": "https://apps.apple.com/us/app/counting-dots-learn-play/id484775327?uo=4",
+      "discovered_at": "2026-12-08T15:14:24.502188584Z"
     },
     {
-      "itunes_id": 951194083,
-      "title": "Vector-Z",
-      "developer": "Juggleware, LLC",
-      "category": "Action",
+      "itunes_id": 1521699089,
+      "title": "Skippys Vegetable Calendar App",
+      "developer": "Katherine Martin",
+      "category": "Lifestyle",
       "genres": [
-        "Action",
-        "Casual",
-        "Games"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/b4/8e/76b48ecb-dd10-d270-f188-d676ce407b4c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.jpg",
-      "rating": 4.2,
-      "rating_count": 10,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/vector-z/id951194083?uo=4",
-      "discovered_at": "2026-12-08T07:00:09.258557546Z"
-    },
-    {
-      "itunes_id": 1229445457,
-      "title": "Figure - China painting",
-      "developer": "子浩 张",
-      "category": "Reference",
-      "genres": [
-        "Reference",
         "Lifestyle"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/97/b4/f5/97b4f561-506d-121a-f512-3f34545066f2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/100x100bb.jpg",
-      "rating": 3.5,
-      "rating_count": 2,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/8e/2b/fa/8e2bfade-f5b7-9911-ee14-67e5979cbd62/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+      "rating": 2.1,
+      "rating_count": 8,
       "game": false,
       "regions": [
         "cn",
@@ -191,21 +120,21 @@
       "iap_title": null,
       "old_price_usd": 48.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E4%BA%BA%E7%89%A9%E7%94%BB-%E5%9B%BD%E7%94%BB%E7%B3%BB%E5%88%97/id1229445457?uo=4",
-      "discovered_at": "2026-12-08T04:34:06.455370323Z"
+      "store_url": "https://apps.apple.com/cn/app/skippys-vegetable-calendar-app/id1521699089?uo=4",
+      "discovered_at": "2026-12-08T14:33:16.665006Z"
     },
     {
-      "itunes_id": 843688376,
-      "title": "Invoice Manager Temia",
-      "developer": "Vladimir Romanov",
-      "category": "Finance",
+      "itunes_id": 1488448057,
+      "title": "Jazz Drummer: Swing Drums",
+      "developer": "Lumbeat",
+      "category": "Education",
       "genres": [
-        "Finance",
-        "Business"
+        "Education",
+        "Music"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/36/1f/2b361f63-1f02-4c86-8d93-a99ef3c5aa36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/80/b2/8680b23f-ea10-8d9a-e30d-bd6e881f5fbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "rating": 4.7,
+      "rating_count": 269,
       "game": false,
       "regions": [
         "cn",
@@ -213,70 +142,21 @@
       ],
       "free_type": "app",
       "iap_title": null,
-      "old_price_usd": 146.99,
+      "old_price_usd": 166.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E5%8F%91%E7%A5%A8%E7%AE%A1%E7%90%86-temia/id843688376?uo=4",
-      "discovered_at": "2026-12-08T04:31:36.629800100Z"
+      "store_url": "https://apps.apple.com/cn/app/jazz-drummer-swing-drums/id1488448057?uo=4",
+      "discovered_at": "2026-12-08T13:43:04.624876083Z"
     },
     {
-      "itunes_id": 721350453,
-      "title": "World Flags and Geography",
-      "developer": "H Valeur",
-      "category": "Trivia",
-      "genres": [
-        "Trivia",
-        "Games",
-        "Education",
-        "Family"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/32/52/bd/3252bd6b-efc5-4f55-248d-818ad2fef905/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
-      "game": true,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/world-flags-and-geography/id721350453?uo=4",
-      "discovered_at": "2026-12-08T03:09:03.484384Z"
-    },
-    {
-      "itunes_id": 684671045,
-      "title": "4Video Video Converter",
-      "developer": "4Videosoft Studio",
+      "itunes_id": 1469840431,
+      "title": "Giftify",
+      "developer": "Vitalii Lavreniuk",
       "category": "Utilities",
       "genres": [
         "Utilities",
         "Photo & Video"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/b3/f5/ecb3f5bb-7536-0240-c0fb-09b33dcc5848/app_mac_store.png/100x100bb.jpg",
-      "rating": 0,
-      "rating_count": 0,
-      "game": false,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 161.99,
-      "old_price_cny": 118.0,
-      "store_url": "https://apps.apple.com/us/app/4video-video-converter/id684671045?mt=12&uo=4",
-      "discovered_at": "2026-12-08T02:55:40.551432Z"
-    },
-    {
-      "itunes_id": 594745648,
-      "title": "iSuper Music Converter",
-      "developer": "AnyMP4 Studio",
-      "category": "Lifestyle",
-      "genres": [
-        "Lifestyle",
-        "Music"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/b9/b6/5ab9b65d-fc0f-8b2d-a2e9-a2f297f4a613/app_mac_store.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/23/4b/c6234bb1-c98f-cc88-6823-582be59c0e9f/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
       "game": false,
@@ -286,120 +166,49 @@
       ],
       "free_type": "app",
       "iap_title": null,
-      "old_price_usd": 151.99,
+      "old_price_usd": 74.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E9%9F%B3%E4%B9%90%E8%BD%AC%E6%8D%A2%E5%99%A8/id594745648?mt=12&uo=4",
-      "discovered_at": "2026-12-08T02:21:48.665755Z"
+      "store_url": "https://apps.apple.com/cn/app/giftify/id1469840431?mt=12&uo=4",
+      "discovered_at": "2026-12-08T13:06:13.320034Z"
     },
     {
-      "itunes_id": 584269128,
-      "title": "Yogicfoods -  Global recipes",
-      "developer": "Gary Saggu",
-      "category": "Lifestyle",
+      "itunes_id": 1434036141,
+      "title": "Crazy Cows - Tower Builder",
+      "developer": "Leszek Szary",
+      "category": "Casual",
       "genres": [
-        "Lifestyle",
-        "Food & Drink"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/9d/ad/319dade3-05f2-7ff6-bfa9-71b80ae2429a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
-      "rating": 4.9,
-      "rating_count": 10,
-      "game": false,
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 48.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/yogicfoods-global-recipes/id584269128?uo=4",
-      "discovered_at": "2026-12-08T02:14:47.675953704Z"
-    },
-    {
-      "itunes_id": 498875442,
-      "title": "Geography Duel: World Practice",
-      "developer": "Ellie's Games, LLC",
-      "category": "Trivia",
-      "genres": [
-        "Trivia",
+        "Casual",
         "Games",
-        "Education",
-        "Word"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/6a/86/d46a864a-6285-9c68-44c0-e7161aaa6437/Geography_Duel_Icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "rating": 3.0,
-      "rating_count": 4,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 9.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/geography-duel-world-practice/id498875442?uo=4",
-      "discovered_at": "2026-12-08T01:05:30.644991Z"
-    },
-    {
-      "itunes_id": 737479996,
-      "title": "Jingle+",
-      "developer": "Charlie Williams",
-      "category": "Entertainment",
-      "genres": [
         "Entertainment",
-        "Music"
+        "Family"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/23/2d/73232d70-8543-c6a6-1ad1-9a2fdd8b3f10/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "rating": 4.5,
-      "rating_count": 335,
-      "game": false,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/7f/76/377f768c-7d76-9f70-7013-b4fce349e4a6/AppIcon1-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "rating": 5.0,
+      "rating_count": 3,
+      "game": true,
       "regions": [
         "cn",
         "us"
       ],
       "free_type": "app",
       "iap_title": null,
-      "old_price_usd": 9.99,
+      "old_price_usd": 22.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/jingle/id737479996?uo=4",
-      "discovered_at": "2026-12-08T00:21:40.406075423Z"
+      "store_url": "https://apps.apple.com/cn/app/crazy-cows-tower-builder/id1434036141?uo=4",
+      "discovered_at": "2026-12-08T11:18:33.825796949Z"
     },
     {
-      "itunes_id": 6833174501,
-      "title": "OpenRes: Real World Tycoon",
-      "developer": "Judith Deutsch",
-      "category": "Strategy",
+      "itunes_id": 1382853667,
+      "title": "Latvian Verb Blitz",
+      "developer": "RusMate.co.uk",
+      "category": "Education",
       "genres": [
-        "Strategy",
-        "Simulation",
-        "Games"
+        "Education",
+        "Travel"
       ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/be/aa/20beaa90-1bdb-493f-fb2d-0148a7b0f625/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d3/a5/a9d3a582-e0e5-ca17-79a2-74f6942a95a3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
       "rating": 0,
       "rating_count": 0,
-      "game": true,
-      "regions": [
-        "us"
-      ],
-      "free_type": "app",
-      "iap_title": null,
-      "old_price_usd": 35.99,
-      "old_price_cny": null,
-      "store_url": "https://apps.apple.com/us/app/openres-real-world-tycoon/id6833174501?uo=4",
-      "discovered_at": "2026-12-07T22:40:10.166057Z"
-    },
-    {
-      "itunes_id": 6830881862,
-      "title": "Price Quote",
-      "developer": "H Valeur",
-      "category": "Productivity",
-      "genres": [
-        "Productivity",
-        "Business"
-      ],
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/0f/93/120f934b-5c5d-4ad5-b4ec-53d052dbe5ab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "rating": 5.0,
-      "rating_count": 1,
       "game": false,
       "regions": [
         "cn",
@@ -409,8 +218,8 @@
       "iap_title": null,
       "old_price_usd": 9.99,
       "old_price_cny": null,
-      "store_url": "https://apps.apple.com/cn/app/price-quote/id6830881862?uo=4",
-      "discovered_at": "2026-12-07T22:39:49.362499Z"
+      "store_url": "https://apps.apple.com/cn/app/latvian-verb-blitz/id1382853667?uo=4",
+      "discovered_at": "2026-12-08T11:01:42.693625Z"
     }
   ]
 }
